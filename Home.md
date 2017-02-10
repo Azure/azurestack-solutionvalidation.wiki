@@ -5,7 +5,6 @@ Here, you will find information about the source code, examples and other detail
 The collateral is divided into different categories:
 * Integration
 * Functional
-* Experience
 * Reliability
 * Performance
 
