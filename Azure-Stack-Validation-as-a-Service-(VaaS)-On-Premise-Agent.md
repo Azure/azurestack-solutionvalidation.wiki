@@ -22,12 +22,16 @@ Perform these steps by creating a directory from where you would like to start t
 
 **Download**
 
-`Invoke-WebRequest -Uri "https://vaastestbinsstorage.blob.core.windows.net/packages/OnPremAgent.zip" -outfile "OnPremAgent.zip"`
-`Expand-Archive -Path ".\OnPremAgent.zip" -DestinationPath <DestinationFolder> -Force`
-
+```
+Invoke-WebRequest -Uri "https://vaastestbinsstorage.blob.core.windows.net/packages/OnPremAgent.zip" -outfile "OnPremAgent.zip"
+Expand-Archive -Path ".\OnPremAgent.zip" -DestinationPath <DestinationFolder> -Force
+Set-Location <DestinationFolder>\OnPremAgent
+```
 **Start**
 
 `.\Microsoft.VaaSOnPrem.TaskEngineHost.exe -c <VaaS SPN/Client Id> -t <VaaSTenantId> -i`
+
+**Note: When starting the agent, the current working directory must be the location of `Microsoft.VaaSOnPrem.TaskEngineHost.exe.`**
 
 The -i switch instructs the agent to check and install all pre-requisites needed by tests. If this was already done on the machine, then you do not have to specify it switch again.
 
