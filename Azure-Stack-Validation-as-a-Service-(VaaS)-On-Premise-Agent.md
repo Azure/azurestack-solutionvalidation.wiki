@@ -1,5 +1,5 @@
 Validation of your Azure Stack Solution can be performed using two ways:
-* Cloud Agent (**zero setup** required but this requires in-bound connectivity to your environment and Azure Stack endpoints (e.g. https://api.[FQDN]) must be resolvable from the internet)
+* Cloud Agent (**zero setup** required but this requires in-bound connectivity to your environment and Azure Stack endpoints (e.g. https://publicapi.[REGION].ext-[FQDN]) must be resolvable from the internet)
 * On-premise Agent 
 
 VaaS On-premise Agent enables you to perform validation in scenarios where in-bound connectivity to your environment is not feasible. 
@@ -9,7 +9,7 @@ VaaS On-premise Agent enables you to perform validation in scenarios where in-bo
 ### Downloading and starting the Agent
 Download the On-premise agent from an **administrator powershell window** on any machine that meets the below criteria:
 
-* access to all Azure Stack endpoints (e.g. nslookup on https://api.[FQDN] must succeed)
+* access to all Azure Stack endpoints
 * .NET 4.6 and PowerShell 5.0 installed
 * at least 8 GB RAM
 * minimum 8 core processors
@@ -23,17 +23,17 @@ Perform these steps by creating a directory from where you would like to start t
 **Download**
 
 ```
-Invoke-WebRequest -Uri "https://vaastestbinsstorage.blob.core.windows.net/packages/OnPremAgent.zip" -outfile "OnPremAgent.zip"
+Invoke-WebRequest -Uri "https://vaastestpacksprodeastus.blob.core.windows.net/packages/OnPremAgent.zip" -outfile "OnPremAgent.zip"
 Expand-Archive -Path ".\OnPremAgent.zip" -DestinationPath <DestinationFolder> -Force
 Set-Location <DestinationFolder>\OnPremAgent
 ```
 **Start**
 
-`.\Microsoft.VaaSOnPrem.TaskEngineHost.exe -c <VaaS SPN/Client Id> -t <VaaSTenantId> -i`
+`.\Microsoft.VaaSOnPrem.TaskEngineHost.exe -u <VaaSUserId> -t <VaaSTenantId> -i`
 
 **Note: When starting the agent, the current working directory must be the location of `Microsoft.VaaSOnPrem.TaskEngineHost.exe.`**
 
-The -i switch instructs the agent to check and install all pre-requisites needed by tests. If this was already done on the machine, then you do not have to specify it switch again.
+The **-i** switch instructs the agent to check and install all pre-requisites needed by tests. If this was already done on the machine, then you do not have to specify it switch again.
 
 If you don’t see any errors reported, then the Agent started successfully. The following example text must appear on the console window.
 `Heartbeat Callback at 11/8/2016 4:45:38 PM`
@@ -49,7 +49,7 @@ Also, ensure tenant id supplied as input is a valid tenant GUID.
 
 * **Acquire Token failed due to invalid credentials**
 
-The issue is due to one of the values provided to the agent during startup is incorrect. Ensure that the tenant id, client id (also called SPN id) and client key (also called SPN key) are correct. All these values are specific to **VaaS credentials**.
+The issue is due to one of the values provided to the agent during startup is incorrect. Ensure that the provided values are valid. All these values are specific to **VaaS credentials**.
 Sometimes, copy pasting these values from editors leads to an extra character getting added to the input. Note, you can explicitly provide the key/password by using the -p parameter when starting agent. This will not mask the input and you can see what you are typing.
 
 * **After the test was scheduled on the Agent, it is still in pending state for more than a minute**
