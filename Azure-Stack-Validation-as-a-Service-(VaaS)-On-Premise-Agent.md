@@ -1,5 +1,5 @@
 Validation of your Azure Stack Solution can be performed using two ways:
-* Cloud Agent (**zero setup** required but this requires in-bound connectivity to your environment and Azure Stack endpoints (e.g. https://publicapi.[REGION].ext-[FQDN]) must be resolvable from the internet)
+* Cloud Agent (**zero setup** required but this requires in-bound connectivity to your environment and Azure Stack endpoints (e.g. `https://api.[environment EXTERNALFQDN]`) must be resolvable from the internet)
 * On-premise Agent 
 
 VaaS On-premise Agent enables you to perform validation in scenarios where in-bound connectivity to your environment is not feasible. 
@@ -23,9 +23,9 @@ Perform these steps by creating a directory from where you would like to start t
 **Download**
 
 ```
-Invoke-WebRequest -Uri "https://vaastestpacksprodeastus.blob.core.windows.net/packages/OnPremAgent.zip" -outfile "OnPremAgent.zip"
-Expand-Archive -Path ".\OnPremAgent.zip" -DestinationPath <DestinationFolder> -Force
-Set-Location <DestinationFolder>\OnPremAgent
+Invoke-WebRequest -Uri "https://vaastestpacksprodeastus.blob.core.windows.net/packages/Microsoft.VaaSOnPrem.TaskEngineHost.1.0.3.nukpkg" -outfile "OnPremAgent.zip"
+Expand-Archive -Path ".\OnPremAgent.zip" -DestinationPath VaaSOnPremAgent.1.0.3 -Force
+Set-Location VaaSOnPremAgent.1.0.3\lib\net46
 ```
 **Start**
 
