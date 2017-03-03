@@ -23,7 +23,7 @@ Perform these steps by creating a directory from where you would like to start t
 **Download**
 
 ```
-Invoke-WebRequest -Uri "https://vaastestpacksprodeastus.blob.core.windows.net/packages/Microsoft.VaaSOnPrem.TaskEngineHost.1.0.3.nukpkg" -outfile "OnPremAgent.zip"
+Invoke-WebRequest -Uri "https://vaastestpacksprodeastus.blob.core.windows.net/packages/Microsoft.VaaSOnPrem.TaskEngineHost.1.0.3.nupkg" -outfile "OnPremAgent.zip"
 Expand-Archive -Path ".\OnPremAgent.zip" -DestinationPath VaaSOnPremAgent.1.0.3 -Force
 Set-Location VaaSOnPremAgent.1.0.3\lib\net46
 ```
