@@ -27,13 +27,21 @@ Invoke-WebRequest -Uri "https://vaastestpacksprodeastus.blob.core.windows.net/pa
 Expand-Archive -Path ".\OnPremAgent.zip" -DestinationPath VaaSOnPremAgent.1.0.3 -Force
 Set-Location VaaSOnPremAgent.1.0.3\lib\net46
 ```
-**Start**
 
-`.\Microsoft.VaaSOnPrem.TaskEngineHost.exe -u <VaaSUserId> -t <VaaSTenantId> -i`
+**Install Pre-requisites**
+```
+$creds = New-Object System.Management.Automation.PSCredential "<aadServiceAdminUser>", (ConvertTo-SecureString "<aadServiceAdminPassword>" -AsPlainText -Force)
+.\VaaSPreReqInstall.ps1 -VaaSPackageUri https://vaastestpacksprodeastus.blob.core.windows.net/packages -AadTenantId <aadTenantId> -ServiceAdminCreds $creds -ArmEndpoint https://adminmanagement.<ExternalFQDN>
+```
+Learn more about the parameters [here](https://github.com/Azure/azurestack-solutionvalidation/wiki/Azure-Stack-Validation-as-a-Service-(VaaS)-Test-Parameters).
+
+**Start Agent**
+
+```
+.\Microsoft.VaaSOnPrem.TaskEngineHost.exe -u <VaaSUserId> -t <VaaSTenantId> 
+```
 
 **Note: When starting the agent, the current working directory must be the location of `Microsoft.VaaSOnPrem.TaskEngineHost.exe.`**
-
-The **-i** switch instructs the agent to check and install all pre-requisites needed by tests. If this was already done on the machine, then you do not have to specify it switch again.
 
 If you don’t see any errors reported, then the Agent started successfully. The following example text must appear on the console window.
 `Heartbeat Callback at 11/8/2016 4:45:38 PM`
