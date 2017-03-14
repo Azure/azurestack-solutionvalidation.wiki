@@ -8,9 +8,10 @@ While you could enter these values manually, the alternative and the **recommend
 * Login into DVM machine or any machine that has access to Azure Stack environment
 * Execute the below in Admin PowerShell window
 
-`$params = Invoke-RestMethod -Method Get -Uri 'https://ASAppGateway:4443/ServiceTypeId/4dde37cc-6ee0-4d75-9444-7061e156507f/CloudDefinition/GetStampInformation'`
-
-`ConvertTo-Json $params > parameters.json`
+```
+$params = Invoke-RestMethod -Method Get -Uri 'https://ASAppGateway:4443/ServiceTypeId/4dde37cc-6ee0-4d75-9444-7061e156507f/CloudDefinition/GetStampInformation'
+ConvertTo-Json $params > parameters.json
+```
 
 * Upload parameters.json on the Portal
 
@@ -21,8 +22,8 @@ Parameter | Description
 Azure Stack Build                 | Azure Stack Build or version number that was deployed e.g. 1.0.170330.0
 External FQDN                     | External FQDN of the Environment. This is **not** the same as your environment domain FQDN. You can also locate this value by searching for "ExternalFqdn" in file C:\EceStore\403314e1-d945-9558-fad2-42ba21985248\80e0921f-56b5-17d3-29f5-cd41bf862787 on the DVM machine.
 AAD Tenant ID                     | Azure Active Directory Tenant specified during Azure Stack deployment. This is the directory where Azure Stack services, portal and other applications get provisioned. This can be a name (e.g. AADDirName.onmicrosoft.com) or a GUID (e.g. ECA23256-6BA0-4F27-8E4D-AFB02F088363). The test uses this value for authenticating service admin or tenant admin. 
-AAD Service Admin Name            | Azure Active Directory Admin of the AAD Directory Tenant specified during Azure Stack deployment. Service Admin has a global administrator role in the directory. (e.g. AADGlobalAdminAccount.AADDirName.onmicrosoft.com). This is needed by tests to automatically create tenant subscriptions in order to parallelize reliability load testing.
-AAD Tenant Admin Name             | Azure Active Directory Tenant Admin that was either provisioned already or needs to be provisioned by the Service Admin in the AAD Directory. For details on provisioning tenant account see [here](https://docs.microsoft.com/en-us/azure/azure-stack/azure-stack-add-new-user-aad). This value is used by the test to perform tenant level operations such as deploying templates to provision resources (VM’s, storage accounts etc.) and execute workloads.
+AAD Service Admin User            | Azure Active Directory Admin of the AAD Directory Tenant specified during Azure Stack deployment. Service Admin has a global administrator role in the directory. (e.g. AADGlobalAdminAccount.AADDirName.onmicrosoft.com). This is needed by tests to automatically create tenant subscriptions in order to parallelize reliability load testing.
+AAD Tenant Admin User             | Azure Active Directory Tenant Admin that was either provisioned already or needs to be provisioned by the Service Admin in the AAD Directory. For details on provisioning tenant account see [here](https://docs.microsoft.com/en-us/azure/azure-stack/azure-stack-add-new-user-aad). This value is used by the test to perform tenant level operations such as deploying templates to provision resources (VM’s, storage accounts etc.) and execute workloads.
 
 ### Sanity checks before kicking off tests
 As mentioned earlier, the tests that get executed perform remote operations. It is therefore crucial that the machine from where the tests are being launched has access to the Azure Stack endpoints. Otherwise the test will be aborted.
@@ -32,11 +33,11 @@ In order to verify that the machine can successfully resolve the addresses, plea
 
 **Step 1:  Resolution of Base URI succeeds**
 
-nslookup `api.<EXTERNALFQDN>`
+nslookup `adminmanagement.<EXTERNALFQDN>`
 
 **Step 2: Access to MAS Portal succeeds**
 
-Open internet browser and navigate to `https://portal.<EXTERNALFQDN>`
+Open internet browser and navigate to `https://adminportal.<EXTERNALFQDN>`
 
 Login using the AAD Service Admin Name and Password values provided in the test pass create page.
 
