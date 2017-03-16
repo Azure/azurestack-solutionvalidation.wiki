@@ -1,13 +1,13 @@
 Validation of your Azure Stack Solution can be performed using two ways:
-* Cloud Agent (**zero setup** required but this requires in-bound connectivity to your environment and Azure Stack endpoints (e.g. `https://api.[environment EXTERNALFQDN]`) must be resolvable from the internet)
+* Cloud Agent (**zero setup** required but this requires in-bound connectivity to your environment and Azure Stack endpoints must be resolvable from the internet)
 * On-premise Agent 
 
 VaaS On-premise Agent enables you to perform validation in scenarios where in-bound connectivity to your environment is not feasible. 
 
 `Note, It is your responsibility to ensure that the machine, where the on-premise agent is running, does not lose out-bound access to the internet. Also, this machine must only be accessible to users who you have authorized to use VaaS.`
 
-### Downloading and starting the Agent
-Download the On-premise agent from an **administrator powershell window** on any machine that meets the below criteria:
+### Downloading and Starting On-Premise Agent
+Perform the below steps on any machine that meets the below criteria:
 
 * access to all Azure Stack endpoints
 * .NET 4.6 and PowerShell 5.0 installed
@@ -18,7 +18,7 @@ Download the On-premise agent from an **administrator powershell window** on any
 
 It is not recommended to use a machine that is part of or hosted on the Azure Stack environment as it is the system under test.
 
-Perform these steps by creating a directory from where you would like to start the agent.
+**Perform these steps from an Admin PowerShell window.**
 
 **Download**
 
