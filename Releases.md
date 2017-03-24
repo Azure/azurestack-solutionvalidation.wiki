@@ -1,3 +1,14 @@
+# **2017-03-30** 
+_Version 1.1.4_
+
+**VaaS Service & Portal**
+* Few bugs fixes
+
+**VaaS On-Premise Agent**
+* Few bugs fixes
+
+**VaaS PowerShell**
+* End to End [Launcher Script](https://github.com/Azure/azurestack-solutionvalidation/wiki/Launching-VaaS-E2E-Script) is back. 
 
 
 # **2017-03-01** 
