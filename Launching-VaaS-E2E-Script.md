@@ -1,8 +1,8 @@
-VaaS test passes can be launched using the LaunchVaaSTests.ps1 script. This script encompases the 4 elements of a VaaS test pass:
+VaaS test passes can be launched using the LaunchVaaSTests.ps1 script. This script encompases the four elements of a VaaS test pass:
 
 * Installing pre-requisites
 * Installing and starting the on premise agent
-* Launching a category of tests (e.g. Integration, Functional, or Reliability)
+* Launching a category of tests (e.g. CI, Integration, or Functional)
 * Reporting of test pass results - monitoring and report file generation
 
 **Perform these steps from an Admin PowerShell window to launch a VaaS test pass:**
@@ -12,7 +12,7 @@ VaaS test passes can be launched using the LaunchVaaSTests.ps1 script. This scri
 ```
 New-Item -ItemType Directory -Path <VaaSLaunchDirectory>
 Set-Location <VaaSLaunchDirectory>
-Invoke-WebRequest -Uri https://vaastestbinsstorage.blob.core.windows.net/packages/Microsoft.VaaS.Scripts.1.1.4.nupkg -OutFile "LaunchVaaS.zip"
+Invoke-WebRequest -Uri https://vaastestpacksprodeastus.blob.core.windows.net/packages/Microsoft.VaaS.Scripts.1.1.4.nupkg -OutFile "LaunchVaaS.zip"
 Expand-Archive -Path ".\LaunchVaaS.zip" -DestinationPath .\ -Force
 ```
 
@@ -22,16 +22,16 @@ In the following example the Functional category of tests is specified.
 ```
 $VaaSAccountCreds = New-Object System.Management.Automation.PSCredential "<VaaSUserId>", (ConvertTo-SecureString "<VaaSUserPassword>"  -AsPlainText -Force)
 .\LaunchVaaSTests.ps1 -VaaSAccountCreds $VaaSAccountCreds `
-                      -VaaSAccountTenantId $VaaSAccountTenantId `
-					  -VaaSSolutionName $VaaSSolutionName `
-					  -VaaSTestPassName $VaaSTestPassName `
-					  -AadTenantId $AadTenantId `
-					  -VaaSTestCategory Functional `
-					  -MaxDurationInHrs 10 `
-					  -ServiceAdminUser $ServiceAdminUser `
-					  -TenantAdminUser $TenantAdminUser `
-					  -ServiceAdminPassword $ServiceAdminPassword `
-					  -TenantAdminPassword $TenantAdminPassword `
-					  -ExternalFqdn $ExternalFqdn
+                      -VaaSAccountTenantId <VaaSAccountTenantId> `
+                      -VaaSSolutionName <VaaSSolutionName> `
+                      -VaaSTestPassName <VaaSTestPassName> `
+                      -AadTenantId <AadTenantId> `
+                      -VaaSTestCategory CI `
+                      -MaxDurationInHrs 10 `
+                      -ServiceAdminUser <ServiceAdminUser> `
+                      -TenantAdminUser <TenantAdminUser> `
+                      -ServiceAdminPassword <ServiceAdminPassword> `
+                      -TenantAdminPassword <TenantAdminPassword> `
+                      -ExternalFqdn <ExternalFqdn>
 ```
 Learn more about the parameters [here](https://github.com/Azure/azurestack-solutionvalidation/wiki/Azure-Stack-Validation-as-a-Service-(VaaS)-Test-Parameters).
