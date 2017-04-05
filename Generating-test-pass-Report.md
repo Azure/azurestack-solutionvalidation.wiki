@@ -5,6 +5,7 @@ In order to report or share results for a test pass, an html report can be gener
 Execute the following in Admin PowerShell window
 
 ```
+Install-Module AzureStackVaaS
 Import-Module AzureStackVaaS
 Add-AzureStackVaaSAccount -TenantId <VaaSTenantId>
 New-AzureStackVaaSTestPassReport -SolutionName <VaaSSolutionName> -TestPassName <VaaSTestPassName>
