@@ -1,3 +1,18 @@
+# **2017-05-02** 
+_Version 1.3.6_
+
+**Optimizing Pre-requisite Installation**
+* Converting script to psm1 module
+* Selective installation of components
+
+**Lazy loading test pass details**
+* Improving load time for test pass summary page
+
+**Few bug fixes and minor improvements**
+* Issues around token expiration and cache
+* Making region mandatory parameter
+
+
 # **2017-04-15** 
 _Version 1.2.5_
 
