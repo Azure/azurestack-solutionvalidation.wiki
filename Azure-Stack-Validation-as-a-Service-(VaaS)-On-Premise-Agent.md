@@ -18,25 +18,24 @@ Perform the below steps on any machine that meets the below criteria:
 
 It is not recommended to use a machine that is part of or hosted on the Azure Stack environment as it is the system under test.
 
-**Perform these steps from an Admin PowerShell window.**
+**Perform these steps from an Admin PowerShell window**
 
 **Download**
-
 ```
-Invoke-WebRequest -Uri "https://vaastestpacksprodeastus.blob.core.windows.net/packages/Microsoft.VaaSOnPrem.TaskEngineHost.1.2.5.nupkg" -outfile "OnPremAgent.zip"
-Expand-Archive -Path ".\OnPremAgent.zip" -DestinationPath VaaSOnPremAgent.1.2.5 -Force
-Set-Location VaaSOnPremAgent.1.2.5\lib\net46
+Invoke-WebRequest -Uri "https://vaastestpacksprodeastus.blob.core.windows.net/packages/Microsoft.VaaSOnPrem.TaskEngineHost.1.3.6.nupkg" -outfile "OnPremAgent.zip"
+Expand-Archive -Path ".\OnPremAgent.zip" -DestinationPath VaaSOnPremAgent.1.3.6 -Force
+Set-Location VaaSOnPremAgent.1.3.6\lib\net46
 ```
 
 **Install Pre-requisites**
 ```
 $creds = New-Object System.Management.Automation.PSCredential "<aadServiceAdminUser>", (ConvertTo-SecureString "<aadServiceAdminPassword>" -AsPlainText -Force)
-.\VaaSPreReqInstall.ps1 -VaaSPackageUri https://vaastestpacksprodeastus.blob.core.windows.net/packages -AadTenantId <aadTenantId> -ServiceAdminCreds $creds -ArmEndpoint https://adminmanagement.<ExternalFQDN>
+Import-Module .\VaaSPreReqs.psm1 -Force
+Install-VaaSPrerequisites -AadTenantId $AadTenantId -ServiceAdminCreds $ServiceAdminCreds -ArmEndpoint https://adminmanagement.$ExternalFqdn -Region $Region
 ```
 Learn more about the parameters [here](https://github.com/Azure/azurestack-solutionvalidation/wiki/Azure-Stack-Validation-as-a-Service-(VaaS)-Test-Parameters).
 
 **Start Agent**
-
 ```
 .\Microsoft.VaaSOnPrem.TaskEngineHost.exe -u <VaaSUserId> -t <VaaSTenantId> 
 ```
@@ -73,8 +72,3 @@ Note, any tests already running on the agent will continue to run but if the hea
 
 If agent process is shutdown ungracefully (note CTRL+C on agent window is considered graceful shutdown), example machine restarted, process killed etc., then the test that was running on it will continue to show as running. If the agent is restarted, then it’s status will be updated to canceled. If the agent is not restarted, then it will appear as running and you will have to manually cancel it.
 Note, pending tests in a test pass will not get executed if there is any test in running state in that same test pass. Tests within a test pass always run sequentially. Under normal scenarios you should be never reaching such a state.
-
-* **Pre-requisites installation failed causing Agent not to register**
-
-Passing the “-i” parameter causes the Agent to first invoke the pre-requisite PowerShell script to install all pre-requisite software before it starts.
-Usually, the installation should not take more than 75 minutes. If the installation fails or giving any issue you can invoke the pre-requisite script (**VaaSPreReqInstall.ps1** in the same directory as agent) first and after it completes start the agent but this time **without** starting “-i” switch parameter. This way you can debug the pre-requisite stage more effectively. 
