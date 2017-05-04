@@ -12,7 +12,7 @@ VaaS test passes can be launched using the LaunchVaaSTests.ps1 script. This scri
 ```
 New-Item -ItemType Directory -Path <VaaSLaunchDirectory>
 Set-Location <VaaSLaunchDirectory>
-Invoke-WebRequest -Uri https://vaastestpacksprodeastus.blob.core.windows.net/packages/Microsoft.VaaS.Scripts.1.2.5.nupkg -OutFile "LaunchVaaS.zip"
+Invoke-WebRequest -Uri https://vaastestpacksprodeastus.blob.core.windows.net/packages/Microsoft.VaaS.Scripts.1.3.6.nupkg -OutFile "LaunchVaaS.zip"
 Expand-Archive -Path ".\LaunchVaaS.zip" -DestinationPath .\ -Force
 ```
 
@@ -32,6 +32,7 @@ $TenantAdminCreds = New-Object System.Management.Automation.PSCredential "<Tenan
                       -MaxDurationInHrs 10 `
                       -ServiceAdminCreds $ServiceAdminCreds `
                       -TenantAdminCreds $TenantAdminCreds `
-                      -ExternalFqdn <ExternalFqdn>
+                      -ExternalFqdn <ExternalFqdn> `
+                      -Region <Region>
 ```
 Learn more about the parameters [here](https://github.com/Azure/azurestack-solutionvalidation/wiki/Azure-Stack-Validation-as-a-Service-(VaaS)-Test-Parameters).
