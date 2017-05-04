@@ -52,48 +52,42 @@ Follow the instructions on the GUI to execute the fault.
 
 Faults|Resources
 ------|---------
-Microsoft.VaaS.ManualFaultActions.ManualFaultNVMeSingleNodeSingleDiskQuickDeath  | NVMe:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultNVMeSingleNodeSingleDiskSlowDeath   | NVMe:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultNVMeSingleNodeTwoDiskQuickDeath     | NVMe:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultNVMeSingleNodeTwoDiskSlowDeath      | NVMe:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultNVMeSingleNodeAllDiskQuickDeath     | NVMe:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultNVMe2NodeSingleDiskQuickDeath       | NVMe:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultNVMe2NodeSingleDiskSlowDeath        | NVMe:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultNVMe2NodeSingleDiskSlowAndQuickDeath| NVMe:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultNVMeSingleNodeSingleDiskAccPull     | NVMe:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultNVMeSingleNode2DiskAccPull          | NVMe:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultSSDSingleNodeSingleDiskQuickDeath   | SSD:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultSSDSingleNodeSingleDiskSlowDeath    | SSD:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultSSDSingleNodeTwoDiskQuickDeath      | SSD:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultSSDSingleNodeTwoDiskSlowDeath       | SSD:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultSSDSingleNodeAllDiskQuickDeath      | SSD:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultSSD2NodeSingleDiskQuickDeath        | SSD:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultSSD2NodeSingleDiskSlowDeath         | SSD:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultSSD2NodeSingleDiskSlowAndQuickDeath | SSD:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultSSDSingleNodeSingleDiskAccPull      | SSD:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultSSDSingleNode2DiskAccPull           | SSD:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultHDDSingleNodeSingleDiskQuickDeath   | HDD:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultHDDSingleNodeSingleDiskSlowDeath    | HDD:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultHDDSingleNodeTwoDiskQuickDeath      | HDD:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultHDDSingleNodeTwoDiskSlowDeath       | HDD:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultHDDSingleNodeAllDiskQuickDeath      | HDD:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultHDD2NodeSingleDiskQuickDeath        | HDD:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultHDD2NodeSingleDiskSlowDeath         | HDD:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultHDD2NodeSingleDiskSlowAndQuickDeath | HDD:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultHDDSingleNodeSingleDiskAccPull      | HDD:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultHDDSingleNode2DiskAccPull           | HDD:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultSingleNode1NVMe1SSD1HDDQuickDeath   | DiskMix:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultSingleNode1NVMe1SSD1HDDSlowDeath    | DiskMix:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFault2Node1SSD1HDDQuickDeath             | DiskMix:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFault2Node1SSD1HDDSlowDeath              | DiskMix:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFault2Node2SSD2HDDQuickDeath             | DiskMix:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultSingleNodeHBACableDisconnect        | HBA:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFault2NodeHBACableDisconnect             | HBA:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFaultSingleNodeHBAPCIeBusFault           | HBA:Dynamic
-Microsoft.VaaS.ManualFaultActions.ManualFault2NodeHBAPCIeBusFault                | HBA:Dynamic
-
-
-
-
-
-
+Microsoft.VaaS.ManualFault.NVMeSingleNodeSingleDiskQuickDeath  | NVMe:Dynamic
+Microsoft.VaaS.ManualFault.NVMeSingleNodeSingleDiskSlowDeath   | NVMe:Dynamic
+Microsoft.VaaS.ManualFault.NVMeSingleNodeTwoDiskQuickDeath     | NVMe:Dynamic
+Microsoft.VaaS.ManualFault.NVMeSingleNodeTwoDiskSlowDeath      | NVMe:Dynamic
+Microsoft.VaaS.ManualFault.NVMeSingleNodeAllDiskQuickDeath     | NVMe:Dynamic
+Microsoft.VaaS.ManualFault.NVMe2NodeSingleDiskQuickDeath       | NVMe:Dynamic
+Microsoft.VaaS.ManualFault.NVMe2NodeSingleDiskSlowDeath        | NVMe:Dynamic
+Microsoft.VaaS.ManualFault.NVMe2NodeSingleDiskSlowAndQuickDeath| NVMe:Dynamic
+Microsoft.VaaS.ManualFault.NVMeSingleNodeSingleDiskAccPull     | NVMe:Dynamic
+Microsoft.VaaS.ManualFault.NVMeSingleNode2DiskAccPull          | NVMe:Dynamic
+Microsoft.VaaS.ManualFault.SSDSingleNodeSingleDiskQuickDeath   | SSD:Dynamic
+Microsoft.VaaS.ManualFault.SSDSingleNodeSingleDiskSlowDeath    | SSD:Dynamic
+Microsoft.VaaS.ManualFault.SSDSingleNodeTwoDiskQuickDeath      | SSD:Dynamic
+Microsoft.VaaS.ManualFault.SSDSingleNodeTwoDiskSlowDeath       | SSD:Dynamic
+Microsoft.VaaS.ManualFault.SSDSingleNodeAllDiskQuickDeath      | SSD:Dynamic
+Microsoft.VaaS.ManualFault.SSD2NodeSingleDiskQuickDeath        | SSD:Dynamic
+Microsoft.VaaS.ManualFault.SSD2NodeSingleDiskSlowDeath         | SSD:Dynamic
+Microsoft.VaaS.ManualFault.SSD2NodeSingleDiskSlowAndQuickDeath | SSD:Dynamic
+Microsoft.VaaS.ManualFault.SSDSingleNodeSingleDiskAccPull      | SSD:Dynamic
+Microsoft.VaaS.ManualFault.SSDSingleNode2DiskAccPull           | SSD:Dynamic
+Microsoft.VaaS.ManualFault.HDDSingleNodeSingleDiskQuickDeath   | HDD:Dynamic
+Microsoft.VaaS.ManualFault.HDDSingleNodeSingleDiskSlowDeath    | HDD:Dynamic
+Microsoft.VaaS.ManualFault.HDDSingleNodeTwoDiskQuickDeath      | HDD:Dynamic
+Microsoft.VaaS.ManualFault.HDDSingleNodeTwoDiskSlowDeath       | HDD:Dynamic
+Microsoft.VaaS.ManualFault.HDDSingleNodeAllDiskQuickDeath      | HDD:Dynamic
+Microsoft.VaaS.ManualFault.HDD2NodeSingleDiskQuickDeath        | HDD:Dynamic
+Microsoft.VaaS.ManualFault.HDD2NodeSingleDiskSlowDeath         | HDD:Dynamic
+Microsoft.VaaS.ManualFault.HDD2NodeSingleDiskSlowAndQuickDeath | HDD:Dynamic
+Microsoft.VaaS.ManualFault.HDDSingleNodeSingleDiskAccPull      | HDD:Dynamic
+Microsoft.VaaS.ManualFault.HDDSingleNode2DiskAccPull           | HDD:Dynamic
+Microsoft.VaaS.ManualFault.SingleNode1NVMe1SSD1HDDQuickDeath   | DiskMix:Dynamic
+Microsoft.VaaS.ManualFault.SingleNode1NVMe1SSD1HDDSlowDeath    | DiskMix:Dynamic
+Microsoft.VaaS.ManualFault.2Node1SSD1HDDQuickDeath             | DiskMix:Dynamic
+Microsoft.VaaS.ManualFault.2Node1SSD1HDDSlowDeath              | DiskMix:Dynamic
+Microsoft.VaaS.ManualFault.2Node2SSD2HDDQuickDeath             | DiskMix:Dynamic
+Microsoft.VaaS.ManualFault.SingleNodeHBACableDisconnect        | HBA:Dynamic
+Microsoft.VaaS.ManualFault.2NodeHBACableDisconnect             | HBA:Dynamic
+Microsoft.VaaS.ManualFault.SingleNodeHBAPCIeBusFault           | HBA:Dynamic
+Microsoft.VaaS.ManualFault.2NodeHBAPCIeBusFault                | HBA:Dynamic
