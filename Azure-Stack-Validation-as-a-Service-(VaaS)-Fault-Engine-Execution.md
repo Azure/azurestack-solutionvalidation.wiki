@@ -50,8 +50,8 @@ Follow the instructions on the GUI to execute the fault.
 
 #### Hardware Fault and Resource Name
 
-Faults | Resources
--------------|------------
+Faults|Resources
+------------------------------------------------------------------------------------|------------
 Microsoft.VaaS.ManualFaultActions.ManualFaultNVMeSingleNodeSingleDiskQuickDeath     | NVMe:Dynamic
 Microsoft.VaaS.ManualFaultActions.ManualFaultNVMeSingleNodeSingleDiskSlowDeath      | NVMe:Dynamic
 Microsoft.VaaS.ManualFaultActions.ManualFaultNVMeSingleNodeTwoDiskQuickDeath        | NVMe:Dynamic
