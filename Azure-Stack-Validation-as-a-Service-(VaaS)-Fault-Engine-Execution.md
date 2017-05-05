@@ -93,7 +93,7 @@ Microsoft.VaaS.ManualFault.SingleNodeHBAPCIeBusFault           | HBA:Dynamic
 Microsoft.VaaS.ManualFault.2NodeHBAPCIeBusFault                | HBA:Dynamic
 
 ### Software Faults
-Software faults target Azure Stack services and infrastructure roles and nodes. 
+Software faults target Azure Stack services and infrastructure roles and nodes. These faults are completely automated. 
 
 #### Software Fault and Resource Name
 
@@ -143,3 +143,27 @@ Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricMovePrimaryReplica<br>Micr
 Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricMovePrimaryReplica<br>Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricServiceSecondaryReplicasRestart<br>Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricRestartStatefulService<br>Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricRestartDeployedCodePackage<br>Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricRemoveReplica | ServiceFabricService:FabricResourceProvider/FrpStorageService
 Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricMovePrimaryReplica<br>Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricServiceSecondaryReplicasRestart<br>Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricRestartStatefulService<br>Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricRestartDeployedCodePackage<br>Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricRemoveReplica | ServiceFabricService:FabricStorageApplication/StorageControllerService
 Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricMovePrimaryReplica<br>Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricServiceSecondaryReplicasRestart<br>Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricRestartStatefulService<br>Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricRestartDeployedCodePackage<br>Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricRemoveReplica | ServiceFabricService:NetworkResourceProvider/FrontendService
+
+
+#### Infrastructure Role Fault and Resource Name
+
+Faults|Resources
+------|---------
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-ACS01
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-ACS02
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-ACS03
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-CA01
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-DC01
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-DC02
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-Gwy01
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-Gwy02
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-Sql01
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-Sql02
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-Xrp01
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-Xrp02
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-Xrp03
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-NC01
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-NC02
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-NC03
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-SLB01
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-SLB02
