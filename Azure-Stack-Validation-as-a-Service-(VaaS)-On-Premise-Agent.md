@@ -29,9 +29,18 @@ Set-Location VaaSOnPremAgent.1.3.6\lib\net46
 
 **Install Pre-requisites**
 ```
-$creds = New-Object System.Management.Automation.PSCredential "<aadServiceAdminUser>", (ConvertTo-SecureString "<aadServiceAdminPassword>" -AsPlainText -Force)
+$ServiceAdminCreds = New-Object System.Management.Automation.PSCredential "<aadServiceAdminUser>", (ConvertTo-SecureString "<aadServiceAdminPassword>" -AsPlainText -Force)
 Import-Module .\VaaSPreReqs.psm1 -Force
-Install-VaaSPrerequisites -AadTenantId $AadTenantId -ServiceAdminCreds $ServiceAdminCreds -ArmEndpoint https://adminmanagement.$ExternalFqdn -Region $Region
+Install-VaaSPrerequisites -AadTenantId $AadTenantId `
+                          -ServiceAdminCreds $ServiceAdminCreds `
+                          -ArmEndpoint https://adminmanagement.$ExternalFqdn `
+                          -Region $Region
+```
+**Install Pre-requisites (Fault Injection Testing Only)**
+```
+Import-Module .\VaaSPreReqs.psm1 -Force
+Install-WebPlatformInstaller
+Install-ServiceFabricSDK
 ```
 Learn more about the parameters [here](https://github.com/Azure/azurestack-solutionvalidation/wiki/Azure-Stack-Validation-as-a-Service-(VaaS)-Test-Parameters).
 
