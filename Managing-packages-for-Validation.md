@@ -1,0 +1,43 @@
+When using `Package Validation` workflow to validate a package, you will need to specify a package URI to an **Azure Storage blob**.
+
+`Note: Maximum size of package must be 10GB`
+
+In this wiki, we will go over few approaches for generating package URI link
+
+### Provision a storage account
+To create a storage account, follow the "**Create a storage account**" steps ONLY in this [link](https://docs.microsoft.com/en-us/azure/storage/storage-create-storage-account#create-a-storage-account). 
+
+Make sure to select type of storage account as **Blob Storage**
+
+### Provision a storage container
+* Navigate to the storage account created in the above step (in [Azure Portal](https://portal.azure.com)) and select it
+* On the left blade look for **Containers** under **Blob Service** and click on it
+* Click on the "**+ Container**" option on the top menu and provide a name for the container e.g. vaaspackages
+
+`Note: The above steps need to be done only once. The same container can be re-used for later validations`
+
+### Upload Package
+* Upload your package, to validate, by selecting the provisioned container and clicking the "**Upload**" menu item on the top menu bar
+* Specify the file to upload and keep defaults for Blob type (i.e. **Block Blob**) and Block size
+
+### Generate package blob URI link for VaaS
+#### Option 1: Using public read container
+`Note: This option opens up your container for anonymous read only access.`
+* Grant **public read access for blobs only** to container by following this [link](https://docs.microsoft.com/en-us/azure/storage/storage-manage-access-to-resources#grant-anonymous-users-permissions-to-containers-and-blobs) section `Grant anonymous users permissions to containers and blobs` ONLY
+* Then click the uploaded package in the container. This will open the `Blob Properties` blade
+* Copy the `URL` from the opened blade
+* This is the `URL` to specify to VaaS
+
+#### Option 2: Generating SAS connection string for container
+* Navigate to the storage account and select it
+* On the left blade look for **Shared access signature** under **Settings** and click on it
+* Check only "Blob" from **Allowed Services options** (uncheck remaining)
+* Check "Container" and "Object" from **Allowed resource types**
+* Check "Read", "List", from **Allowed permissions**
+* Select **Start time** as current time and **End time** as 1 hour depending on how long the test pass will go for
+* Click on "**Generate SAS**" and save the "Blob service SAS URL" string
+* Add the container name and package path as the last `URL` segment in the `URL` string. 
+E.g. if your package name is mypackage.msi and generated SAS string is 
+https://<storageaccountname>.blob.core.windows.net/?sv=2016-05-31&ss=b&srt=co&sp=rl&se=2017-05-11T21:41:05Z&st=2017-05-11T13:41:05Z&spr=https
+**make it**
+https://<storageaccountname>.blob.core.windows.net/**<containername>/mypackage.msi**?sv=2016-05-31&ss=b&srt=co&sp=rl&se=2017-05-11T21:41:05Z&st=2017-05-11T13:41:05Z&spr=https
