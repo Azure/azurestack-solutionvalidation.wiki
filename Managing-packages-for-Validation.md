@@ -2,8 +2,6 @@ When using `Package Validation` workflow to validate a package, you will need to
 
 `Note: Maximum size of package must be 10GB`
 
-In this wiki, we will go over few approaches for generating package URI link
-
 ### Provision a storage account
 To create a storage account, follow the "**Create a storage account**" steps ONLY in this [link](https://docs.microsoft.com/en-us/azure/storage/storage-create-storage-account#create-a-storage-account). 
 
@@ -37,7 +35,11 @@ Make sure to select type of storage account as **Blob Storage**
 * Select **Start time** as current time and **End time** as 1 hour depending on how long the test pass will go for
 * Click on "**Generate SAS**" and save the "Blob service SAS URL" string
 * Add the container name and package path as the last `URL` segment in the `URL` string. 
-E.g. if your package name is mypackage.msi and generated SAS string is 
-https://<storageaccountname>.blob.core.windows.net/?sv=2016-05-31&ss=b&srt=co&sp=rl&se=2017-05-11T21:41:05Z&st=2017-05-11T13:41:05Z&spr=https
+
+E.g. if your package name is `mypackage.msi` and generated SAS string is 
+
+https://`storageaccountname`.blob.core.windows.net/?sv=2016-05-31&ss=b&srt=co&sp=rl&se=2017-05-11T21:41:05Z&st=2017-05-11T13:41:05Z&spr=https
+
 **make it**
-https://<storageaccountname>.blob.core.windows.net/**<containername>/mypackage.msi**?sv=2016-05-31&ss=b&srt=co&sp=rl&se=2017-05-11T21:41:05Z&st=2017-05-11T13:41:05Z&spr=https
+
+https://`storageaccountname`.blob.core.windows.net/`containername`/**mypackage.msi**?sv=2016-05-31&ss=b&srt=co&sp=rl&se=2017-05-11T21:41:05Z&st=2017-05-11T13:41:05Z&spr=https
