@@ -95,20 +95,20 @@ Microsoft.VaaS.ManualFault.ClusterNodePlannedRebootSingleNode         �
 Microsoft.VaaS.ManualFault.ClusterNodePlannedRebootTwoNodes              | ClusterNode:Dynamic
 Microsoft.VaaS.ManualFault.ClusterNodeUnPlannedRebootSingleNodePowerOff  | ClusterNode:Dynamic
 Microsoft.VaaS.ManualFault.ClusterNodeUnPlannedRebootTwoNodesPowerOff    | ClusterNode:Dynamic
-Microsoft.VaaS.ManualFault.ClusterNodeUnPlannedRebootTwoNodesPowerOffDelayStart     | ClusterNode:Dynamic
-Microsoft.VaaS.ManualFault.NetworkAdapterUnplugSingleNodeOneNicPortQuick            | NetworkAdapter:Dynamic
-Microsoft.VaaS.ManualFault.NetworkAdapterUnplugSingleNodeOneNicPortLong             | NetworkAdapter:Dynamic
-Microsoft.VaaS.ManualFault.NetworkAdapterUnplugSingleNodeTwoNicsPortQuick           | NetworkAdapter:Dynamic
-Microsoft.VaaS.ManualFault.NetworkAdapterUnplugSingleNodeTwoNicsPortLong            | NetworkAdapter:Dynamic
-Microsoft.VaaS.ManualFault.NetworkAdapterUnplugSingleNodeTwoNicsPortQuickOneByOne   | NetworkAdapter:Dynamic
-Microsoft.VaaS.ManualFault.NetworkAdapterUnplugSingleNodeTwoNicsPortLongOneByOne    | NetworkAdapter:Dynamic
+Microsoft.VaaS.ManualFault.ClusterNodeUnPlannedRebootTwoNodesPowerOffDelayStart | ClusterNode:Dynamic
+Microsoft.VaaS.ManualFault.NetworkAdapterUnplugSingleNodeOneNicPortQuick | NetworkAdapter:Dynamic
+Microsoft.VaaS.ManualFault.NetworkAdapterUnplugSingleNodeOneNicPortLong  | NetworkAdapter:Dynamic
+Microsoft.VaaS.ManualFault.NetworkAdapterUnplugSingleNodeTwoNicsPortQuick | NetworkAdapter:Dynamic
+Microsoft.VaaS.ManualFault.NetworkAdapterUnplugSingleNodeTwoNicsPortLong | NetworkAdapter:Dynamic
+Microsoft.VaaS.ManualFault.NetworkAdapterUnplugSingleNodeTwoNicsPortQuickOneByOne | NetworkAdapter:Dynamic
+Microsoft.VaaS.ManualFault.NetworkAdapterUnplugSingleNodeTwoNicsPortLongOneByOne | NetworkAdapter:Dynamic
 Microsoft.VaaS.ManualFault.NetworkAdapterUnplugSingleNodeTwoNicsPortLongSwitchCable | NetworkAdapter:Dynamic
-Microsoft.VaaS.ManualFault.NetworkAdapterUnplugTwoNodesOneNicPortEachLong           | NetworkAdapter:Dynamic
-Microsoft.VaaS.ManualFault.NetworkAdapterUnplugTwoNodesTwoNicPortsEachLong          | NetworkAdapter:Dynamic
-Microsoft.VaaS.ManualFault.NetworkAdapterDisableOneNodeOneNicPortsQuick             | NetworkAdapter:Dynamic
-Microsoft.VaaS.ManualFault.NetworkAdapterDisableOneNodeOneNicPortsLong              | NetworkAdapter:Dynamic
-Microsoft.VaaS.ManualFault.NetworkAdapterDisableOneNodeTwoNicPortsQuick             | NetworkAdapter:Dynamic
-Microsoft.VaaS.ManualFault.NetworkAdapterDisableOneNodeTwoNicPortsLong              | NetworkAdapter:Dynamic
+Microsoft.VaaS.ManualFault.NetworkAdapterUnplugTwoNodesOneNicPortEachLong | NetworkAdapter:Dynamic
+Microsoft.VaaS.ManualFault.NetworkAdapterUnplugTwoNodesTwoNicPortsEachLong | NetworkAdapter:Dynamic
+Microsoft.VaaS.ManualFault.NetworkAdapterDisableOneNodeOneNicPortsQuick | NetworkAdapter:Dynamic
+Microsoft.VaaS.ManualFault.NetworkAdapterDisableOneNodeOneNicPortsLong | NetworkAdapter:Dynamic
+Microsoft.VaaS.ManualFault.NetworkAdapterDisableOneNodeTwoNicPortsQuick | NetworkAdapter:Dynamic
+Microsoft.VaaS.ManualFault.NetworkAdapterDisableOneNodeTwoNicPortsLong | NetworkAdapter:Dynamic
 
 ### Software Faults
 Software faults target Azure Stack services and infrastructure roles and nodes. These faults are completely automated. 
