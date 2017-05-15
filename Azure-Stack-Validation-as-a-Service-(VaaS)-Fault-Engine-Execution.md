@@ -93,9 +93,7 @@ Microsoft.VaaS.ManualFault.SingleNodeHBAPCIeBusFault           | HBA:Dynamic
 Microsoft.VaaS.ManualFault.2NodeHBAPCIeBusFault                | HBA:Dynamic
 Microsoft.VaaS.ManualFault.ClusterNodePlannedRebootSingleNode            | ClusterNode:Dynamic
 Microsoft.VaaS.ManualFault.ClusterNodePlannedRebootTwoNodes              | ClusterNode:Dynamic
-Microsoft.VaaS.ManualFault.ClusterNodeUnPlannedRebootSingleNodeBugCheck  | ClusterNode:Dynamic
 Microsoft.VaaS.ManualFault.ClusterNodeUnPlannedRebootSingleNodePowerOff  | ClusterNode:Dynamic
-Microsoft.VaaS.ManualFault.ClusterNodeUnPlannedRebootTwoNodesBugCheck    | ClusterNode:Dynamic
 Microsoft.VaaS.ManualFault.ClusterNodeUnPlannedRebootTwoNodesPowerOff    | ClusterNode:Dynamic
 Microsoft.VaaS.ManualFault.ClusterNodeUnPlannedRebootTwoNodesPowerOffDelayStart     | ClusterNode:Dynamic
 Microsoft.VaaS.ManualFault.NetworkAdapterUnplugSingleNodeOneNicPortQuick            | NetworkAdapter:Dynamic
