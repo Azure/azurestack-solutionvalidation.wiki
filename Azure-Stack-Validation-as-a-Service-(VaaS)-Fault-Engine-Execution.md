@@ -46,8 +46,6 @@ Follow the instructions on the GUI to execute the fault.
 * Once, fault is completed, you can optionally specify any notes for tracking purposes.
 * Then click “Pass” if everything in the instructions completed successfully otherwise “Fail”.
 
-`Note: Make sure to complete fault (I.e. pass or fail) within ` **90 minutes**
-
 #### Hardware Fault and Resource Name
 
 Faults|Resources
