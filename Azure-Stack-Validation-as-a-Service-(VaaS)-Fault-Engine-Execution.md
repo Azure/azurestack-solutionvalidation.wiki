@@ -52,7 +52,6 @@ Follow the instructions on the GUI to execute the fault.
 
 Faults|Resources
 ------|---------
-
 Microsoft.VaaS.ManualFault.NVMeSingleNodeSingleDiskAccPull     | NVMe:Dynamic
 Microsoft.VaaS.ManualFault.NVMeSingleNode2DiskAccPull          | NVMe:Dynamic
 Microsoft.VaaS.ManualFault.SSDSingleNodeSingleDiskAccPull      | SSD:Dynamic
