@@ -61,8 +61,6 @@ Microsoft.VaaS.ManualFault.2NodeHBACableDisconnect             | HBA:Dynamic
 Microsoft.VaaS.ManualFault.ClusterNodePlannedRebootSingleNode            | ClusterNode:Dynamic
 Microsoft.VaaS.ManualFault.ClusterNodePlannedRebootTwoNodes              | ClusterNode:Dynamic
 Microsoft.VaaS.ManualFault.ClusterNodeUnPlannedRebootSingleNodePowerOff  | ClusterNode:Dynamic
-Microsoft.VaaS.ManualFault.ClusterNodeUnPlannedRebootTwoNodesPowerOff    | ClusterNode:Dynamic
-Microsoft.VaaS.ManualFault.ClusterNodeUnPlannedRebootTwoNodesPowerOffDelayStart | ClusterNode:Dynamic
 Microsoft.VaaS.ManualFault.NetworkAdapterUnplugSingleNodeOneNicPortQuick | NetworkAdapter:Dynamic
 Microsoft.VaaS.ManualFault.NetworkAdapterUnplugSingleNodeOneNicPortLong  | NetworkAdapter:Dynamic
 Microsoft.VaaS.ManualFault.NetworkAdapterUnplugSingleNodeTwoNicsPortQuick | NetworkAdapter:Dynamic
