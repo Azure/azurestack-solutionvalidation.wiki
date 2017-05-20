@@ -42,12 +42,14 @@ Import-Module .\VaaSPreReqs.psm1 -Force
 Install-WebPlatformInstaller
 Install-ServiceFabricSDK
 ```
-Learn more about the parameters [here](https://github.com/Azure/azurestack-solutionvalidation/wiki/Azure-Stack-Validation-as-a-Service-(VaaS)-Test-Parameters).
-
 **Start Agent**
 ```
 .\Microsoft.VaaSOnPrem.TaskEngineHost.exe -u <VaaSUserId> -t <VaaSTenantId> 
 ```
+
+Parameter | Description |
+----------|------------|
+VaaSTenantID | AAD Tenant Id for the Azure account registered with VaaS. Learn more [here](https://social.msdn.microsoft.com/Forums/en-US/bd28ba19-596c-43cd-9494-bab7fa840a07/aad-tenant-id-for-subscription?forum=WindowsAzureAD).  |
 
 **Note: When starting the agent, the current working directory must be the location of `Microsoft.VaaSOnPrem.TaskEngineHost.exe.`**
 
