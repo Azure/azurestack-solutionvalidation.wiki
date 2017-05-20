@@ -27,7 +27,7 @@ Expand-Archive -Path ".\OnPremAgent.zip" -DestinationPath VaaSOnPremAgent.1.3.6 
 Set-Location VaaSOnPremAgent.1.3.6\lib\net46
 ```
 
-**Install Pre-requisites**
+**Install ALL pre-requisites**
 ```
 $ServiceAdminCreds = New-Object System.Management.Automation.PSCredential "<aadServiceAdminUser>", (ConvertTo-SecureString "<aadServiceAdminPassword>" -AsPlainText -Force)
 Import-Module .\VaaSPreReqs.psm1 -Force
@@ -36,7 +36,7 @@ Install-VaaSPrerequisites -AadTenantId $AadTenantId `
                           -ArmEndpoint https://adminmanagement.$ExternalFqdn `
                           -Region $Region
 ```
-**Install Pre-requisites (Fault Injection Testing Only)**
+**Install minimal pre-requisites needed for Fault Injection Testing**
 ```
 Import-Module .\VaaSPreReqs.psm1 -Force
 Install-WebPlatformInstaller
