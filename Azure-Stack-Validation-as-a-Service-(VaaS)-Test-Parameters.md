@@ -29,7 +29,7 @@ For manually locating these values, open the ECE **configuration file** `C:\EceS
 
 Parameter | Description
 -------------|------------
-Azure Stack Build                 | Azure Stack Build or version number that was deployed e.g. 1.0.170330.0. Search for **version** in the configuration file.
+Azure Stack Build                 | Azure Stack Build or version number that was deployed e.g. 1.0.170330.0. Search for **StampVersion** in the parameters.json file generated above
 External FQDN                     | External FQDN of the Environment. Search for **ExternalFqdn** in the configuration file.
 AAD Tenant ID                     | Azure Active Directory Tenant specified during Azure Stack deployment. Search for **AADTenant** in the configuration file and select the **GUID** value in the `Id` tag.
 Region                            | Azure Stack deployment region. Search for **Region** in the configuration file.
