@@ -33,7 +33,7 @@ Azure Stack Build                 | Azure Stack Build or version number that was
 External FQDN                     | External FQDN of the Environment. Search for **ExternalFqdn** in the configuration file.
 AAD Tenant ID                     | Azure Active Directory Tenant specified during Azure Stack deployment. Search for **AADTenant** in the configuration file and select the **GUID** value in the `Id` tag.
 Region                            | Azure Stack deployment region. Search for **Region** in the configuration file.
-AAD Service Admin User            | Azure Active Directory Admin of the AAD Directory Tenant specified during Azure Stack deployment. Search for **UniqueName** in the configuration file.
+AAD Service Admin User            | Azure Active Directory Admin of the AAD Directory Tenant specified during Azure Stack deployment. Search for **AADTenant** in the configuration file and select the value in the `UniqueName` tag in the configuration file
 AAD Tenant Admin User             | Azure Active Directory Tenant Admin that was either provisioned already or needs to be provisioned by the Service Admin in the AAD Directory. For details on provisioning tenant account see [here](https://docs.microsoft.com/en-us/azure/azure-stack/azure-stack-add-new-user-aad). This value is used by the test to perform tenant level operations such as deploying templates to provision resources (VM’s, storage accounts etc.) and execute workloads.
 
 ### Sanity checks before kicking off tests
