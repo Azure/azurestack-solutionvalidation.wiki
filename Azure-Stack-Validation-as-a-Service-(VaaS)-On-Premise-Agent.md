@@ -49,6 +49,7 @@ Install-ServiceFabricSDK
 
 Parameter | Description |
 ----------|------------|
+VaaSUserID | User ID used to login to the VaaS Portal (e.g. UserName@Contoso.com )  |
 VaaSTenantID | AAD Tenant Id for the Azure account registered with VaaS. Learn more [here](https://social.msdn.microsoft.com/Forums/en-US/bd28ba19-596c-43cd-9494-bab7fa840a07/aad-tenant-id-for-subscription?forum=WindowsAzureAD).  |
 
 **Note: When starting the agent, the current working directory must be the location of `Microsoft.VaaSOnPrem.TaskEngineHost.exe.`**
