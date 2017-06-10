@@ -18,10 +18,10 @@ While you could enter these values manually using the method described in the be
 
 ```
 $params = Invoke-RestMethod -Method Get -Uri 'https://ASAppGateway:4443/ServiceTypeId/4dde37cc-6ee0-4d75-9444-7061e156507f/CloudDefinition/GetStampInformation'
-ConvertTo-Json $params > parameters.json
+ConvertTo-Json $params > portalparameters.json
 ```
 
-* Upload parameters.json on the Portal
+* Upload portalparameters.json on the Portal
 
 ### Below are the details on the parameters:
 
