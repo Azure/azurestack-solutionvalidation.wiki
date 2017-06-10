@@ -12,7 +12,7 @@ VaaS test passes can be launched using the LaunchVaaSTests.ps1 script. This scri
 ```
 New-Item -ItemType Directory -Path <VaaSLaunchDirectory>
 Set-Location <VaaSLaunchDirectory>
-Invoke-WebRequest -Uri https://vaastestpacksprodeastus.blob.core.windows.net/packages/Microsoft.VaaS.Scripts.1.3.6.nupkg -OutFile "LaunchVaaS.zip"
+Invoke-WebRequest -Uri https://vaastestpacksprodeastus.blob.core.windows.net/packages/Microsoft.VaaS.Scripts.2.0.0.nupkg -OutFile "LaunchVaaS.zip"
 Expand-Archive -Path ".\LaunchVaaS.zip" -DestinationPath .\ -Force
 ```
 
