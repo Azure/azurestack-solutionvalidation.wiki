@@ -1,3 +1,25 @@
+# **2017-06-09** 
+_Version 2.0.0_
+
+**Solution Validation & Package Signing Workflow**
+
+This is the workflow you will use to validate your solution or package. You can also use this to get your packages signed. The workflow can only be executed via Portal in this release (i.e. no powerShell support).
+Please check with vaashelp for any further questions or demo requests. 
+
+**Cloud Simulation Engine**
+
+Validation is done by accelerating several months of live data center operations to a smaller duration. These operations consists of both user workloads & faults
+The Cloud Simulation engine validation suite will do exactly this and has now been released in both Test Passes and Validation workflows.
+
+**Validation Suites Streaming Analytics**
+
+Cloud Simulation Engine Suite runs for days. While it is running you can monitor live operation statistics as well as Solution SLA by clicking the context menu (which is what you click to download logs) and selecting “**View Operations**” option.
+
+**Few bug fixes and minor improvements**
+* Subscriptions to workflows
+* Improvements in scripts and logging
+* Detailed error messages
+
 # **2017-05-02** 
 _Version 1.3.6_
 
