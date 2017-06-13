@@ -20,6 +20,21 @@ Cloud Simulation Engine Suite runs for days. While it is running you can monitor
 * Improvements in scripts and logging
 * Detailed error messages
 
+**Important: The Following Steps will need to be performed to re-enable VaaS post-patch:**
+
+1.	Delete all the below applications that were provisioned in your Azure AD tenant (optional but recommended to avoid confusion). These applications appear under Publisher is “Azure Stack Validation”
+2.	Login in to https://aka.ms/vaas with your VaaS credentials. You will be prompted for consent again.
+3.	Once logged in, you may get an error “Unauthorized”. At this point go back to your Azure AD tenant. You will see the following two applications provisioned, this time from Publisher “Microsoft”
+* 	      AzureStack Validation Management Api
+* 	      AzureStack Validation Portal
+4.	Select the “AzureStack Validation Management Api“ application and re-assign the user role (e.g. Owner, Test Contributor etc.) for it just like before.
+5.	Log out from the Portal and re-login. This time everything should work and you will be able to access your data.
+6.	Re-download packages again and resume.
+* 	Agent [here](https://github.com/Azure/azurestack-solutionvalidation/wiki/Azure-Stack-Validation-as-a-Service-(VaaS)-On-Premise-Agent)
+* 	Report cmdlets [here](https://github.com/Azure/azurestack-solutionvalidation/wiki/Generating-test-pass-Report)
+* 	Launcher Script [here](https://github.com/Azure/azurestack-solutionvalidation/wiki/Launching-VaaS-E2E-Script)
+
+
 # **2017-05-02** 
 _Version 1.3.6_
 
