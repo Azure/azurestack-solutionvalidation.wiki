@@ -20,7 +20,7 @@ Cloud Simulation Engine Suite runs for days. While it is running you can monitor
 * Improvements in scripts and logging
 * Detailed error messages
 
-**Important: The Following Steps will need to be performed to re-enable VaaS post-patch:**
+**Important: The Following Steps will need to be performed to re-enable VaaS post-patch for Exiting VaaS Users:**
 
 1.	Delete all the below applications that were provisioned in your Azure AD tenant (optional but recommended to avoid confusion). These applications appear under Publisher is “Azure Stack Validation”
 2.	Login in to https://aka.ms/vaas with your VaaS credentials. You will be prompted for consent again.
