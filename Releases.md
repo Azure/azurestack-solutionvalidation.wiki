@@ -1,3 +1,11 @@
+# **2017-06-19** 
+_Version 2.1.0_
+
+**Few bug fixes and improvements**
+* Renaming “Common” agent to “Azure Cloud”
+* Enhanced logging in validation suites
+* Refining Cloud simulation engine suite list
+
 # **2017-06-09** 
 _Version 2.0.0_
 
