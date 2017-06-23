@@ -1,1 +1,27 @@
-Release updated
+**Getting Started**
+
+* [[Home]]
+
+**VaaS**
+
+* [[On-Premise Agent|Azure-Stack-Validation-as-a-Service-(VaaS)-On-Premise-Agent]]
+* [[Azure Stack Test Parameters|Azure-Stack-Validation-as-a-Service-(VaaS)-Test-Parameters]]
+* [[Azure Stack Diagnostics|Diagnostics-Collection-as-a-part-of-Test]]
+* **Azure Stack Test Pass WF**
+   * [[Using PowerShell Automation|Launching-VaaS-E2E-Script]]
+   * [[Test Pass Report|Generating-test-pass-Report]]
+* **Validation WF**
+   * [[Uploading OEM Extension Package|https://github.com/Azure/azurestack-solutionvalidation/wiki/Managing-packages-for-Validation]]
+
+**Suites**
+
+* [[Fault Engine|Azure-Stack-Validation-as-a-Service-(VaaS)-Fault-Engine-Execution]]
+
+**Releases**
+
+* [[2017-06-19|Releases#2017-06-19]]
+* [[2017-06-09|Releases#2017-06-09]]
+* [[2017-05-02|Releases#2017-05-02]]
+* [[2017-04-15|Releases#2017-04-15]]
+* [[2017-03-30|Releases#2017-03-30]]
+* [[2017-03-01|Releases#2017-03-01]]
