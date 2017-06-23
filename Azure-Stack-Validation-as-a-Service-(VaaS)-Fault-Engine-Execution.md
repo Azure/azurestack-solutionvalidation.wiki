@@ -1,3 +1,11 @@
+
+1. <a href="#overview">Overview</a>
+2. <a href="#hardwarefaults">Hardware Faults</a>
+3. <a href="#servicesfaults">Services Faults</a>
+4. <a href="#infrafaults">Infrastructure VM Faults</a>
+
+
+<a name="overview" />
 A Cloud solution is designed to be resilient and tolerant to multiple types of software and hardware faults. 
 By accelerating the occurrence of these faults in validation, it is possible to uncover issues earlier thereby reducing the Cloud down incidents. The fault injection engine is designed & implemented to inject such real-world faults. 
 
@@ -33,6 +41,8 @@ Once, started continue with below steps.
 
 ## Fault and Resource Matrix
 The Fault Engine test supports both hardware and software/infrastructure faults on various resources. The below tables provide a list of faults available in each category.
+
+<a name="hardwarefaults" />
 
 ### Hardware Faults
 Hardware faults currently require manual intervention. When the Fault Engine test is scheduled on the on-premise agent (e.g. on DVM machine), **a GUI will pop** with detailed instructions on executing the fault. 
@@ -74,6 +84,8 @@ Microsoft.VaaS.ManualFault.NetworkAdapterDisableOneNodeOneNicPortsQuick | Netwo
 Microsoft.VaaS.ManualFault.NetworkAdapterDisableOneNodeOneNicPortsLong | NetworkAdapter:Dynamic
 Microsoft.VaaS.ManualFault.NetworkAdapterDisableOneNodeTwoNicPortsQuick | NetworkAdapter:Dynamic
 Microsoft.VaaS.ManualFault.NetworkAdapterDisableOneNodeTwoNicPortsLong | NetworkAdapter:Dynamic
+
+<a name="servicesfaults" />
 
 ### Software Faults
 Software faults target Azure Stack services and infrastructure roles and nodes. These faults are completely automated. 
@@ -127,6 +139,7 @@ Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricMovePrimaryReplica<br>Micr
 Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricMovePrimaryReplica<br>Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricServiceSecondaryReplicasRestart<br>Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricRestartStatefulService<br>Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricRestartDeployedCodePackage<br>Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricRemoveReplica | ServiceFabricService:FabricStorageApplication/StorageControllerService
 Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricMovePrimaryReplica<br>Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricServiceSecondaryReplicasRestart<br>Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricRestartStatefulService<br>Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricRestartDeployedCodePackage<br>Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricRemoveReplica | ServiceFabricService:NetworkResourceProvider/FrontendService
 
+<a name="infrafaults" />
 
 #### Infrastructure Role Fault and Resource Name
 
