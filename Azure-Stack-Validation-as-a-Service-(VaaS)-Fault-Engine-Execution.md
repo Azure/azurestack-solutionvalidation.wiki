@@ -23,11 +23,11 @@ Once, started continue with below steps.
 
 ![faultengineparameters](https://vaasexternaldependencies.blob.core.windows.net/github/faultengineinjectionparameters.PNG)
 
-* Specify the name of the fault to execute. See “Fault and Resource Matrix” section below for more information on the value to specify.
+* Specify the name of the fault to execute or `*` to execute all automated faults. See “Fault and Resource Matrix” section below for more information on the value to specify.
 
-* Specify the name of the resource to fault. See “Fault and Resource Matrix” section below for more information on the value to specify.
+* Specify the name of the resource to fault or `*` to cover all applicable resources. See “Fault and Resource Matrix” section below for more information on the value to specify.
 
-* (Optional): If `RunTimeInHrs` is not specified then the fault is executed only once. Otherwise, it is executed until run time elapses.
+* (Optional): If `RunTimeInHrs` is not specified then all faults are executed only once. Otherwise, it is executed until run time elapses.
 
 * (Optional): Specify, a connection string to your Azure Storage blob to enable automatic diagnostic logs upload during the test execution. Click [here](https://github.com/Azure/azurestack-solutionvalidation/wiki/Diagnostics-Collection-as-a-part-of-Test) to learn more.
 
