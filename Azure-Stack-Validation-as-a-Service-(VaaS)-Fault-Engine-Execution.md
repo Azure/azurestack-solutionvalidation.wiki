@@ -20,7 +20,7 @@ Once, started continue with below steps.
 ## Execution Steps:
 * Navigate [here](https://github.com/Azure/azurestack-solutionvalidation/wiki/Azure-Stack-Validation-as-a-Service-(VaaS)-Test-Parameters) to learn about how to create a Solution and a Test Pass. 
 * Make sure your system is health before scheduling a fault. If system is not health, fault inject engine aborts your test. 
-* To check system health status, visit https://adminportal.EXTERNALFQDN. You need to fix warnings and errors before launching a test.
+* To check system health status, visit https://adminportal.EXTERNALFQDN on the DVM machine. You need to fix warnings and errors before launching a test.
 * Select the `Fault Injection Engine` from the Test Selection Page and click `Edit` link to edit parameters.
 
 ![faultengineparameters](https://vaasexternaldependencies.blob.core.windows.net/github/faultengineinjectionparameters.PNG)
