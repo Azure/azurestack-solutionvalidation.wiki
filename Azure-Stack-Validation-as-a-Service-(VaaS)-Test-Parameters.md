@@ -18,23 +18,25 @@ While you could enter these values manually using the method described in the be
 
 ```
 $params = Invoke-RestMethod -Method Get -Uri 'https://ASAppGateway:4443/ServiceTypeId/4dde37cc-6ee0-4d75-9444-7061e156507f/CloudDefinition/GetStampInformation'
-ConvertTo-Json $params > portalparameters.json
+ConvertTo-Json $params > stampinfoproperties.json
 ```
 
-* Upload portalparameters.json on the Portal
+* Upload stampinfoproperties.json on the Portal
 
 ### Below are the details on the parameters:
 
 For manually locating these values, open the ECE **configuration file** `C:\EceStore\403314e1-d945-9558-fad2-42ba21985248\80e0921f-56b5-17d3-29f5-cd41bf862787` on the DVM machine
 
-Parameter | Description
--------------|------------
-Azure Stack Build                 | Azure Stack Build or version number that was deployed e.g. 1.0.170330.0. Search for **StampVersion** in the parameters.json file generated above
-External FQDN                     | External FQDN of the Environment. Search for **ExternalFqdn** in the configuration file.
-AAD Tenant ID                     | Azure Active Directory Tenant specified during Azure Stack deployment. Search for **AADTenant** in the configuration file and select the **GUID** value in the `Id` tag.
-Region                            | Azure Stack deployment region. Search for **Region** in the configuration file.
-AAD Service Admin User            | Azure Active Directory Admin of the AAD Directory Tenant specified during Azure Stack deployment. Search for **AADTenant** in the configuration file and select the value in the `UniqueName` tag in the configuration file
-AAD Tenant Admin User             | Azure Active Directory Tenant Admin that was either provisioned already or needs to be provisioned by the Service Admin in the AAD Directory. For details on provisioning tenant account see [here](https://docs.microsoft.com/en-us/azure/azure-stack/azure-stack-add-new-user-aad). This value is used by the test to perform tenant level operations such as deploying templates to provision resources (VM’s, storage accounts etc.) and execute workloads.
+Parameter    | Description
+-------------|-----------------
+Azure Stack Build                      | Azure Stack Build or version number that was deployed e.g. 1.0.170330.0
+Tenant ID                              | Azure Active Directory Tenant specified during Azure Stack deployment. Search for **AADTenant** in the configuration file and select the **GUID** value in the `Id` tag.
+Region                                 | Azure Stack deployment region. Search for **Region** in the configuration file.
+Tenant Resource Manager                | Tenant ARM endpoint. E.g. `https://management.<ExternalFqdn>`
+Admin Resource Manager                 | Admin ARM endpoint. E.g. `https://adminmanagement.<ExternalFqdn>`
+External FQDN                          | External FQDN of the Environment. Search for **ExternalFqdn** in the configuration file.
+Tenant User                            | Azure Active Directory Tenant Admin that was either provisioned already or needs to be provisioned by the Service Admin in the AAD Directory. For details on provisioning tenant account see [here](https://docs.microsoft.com/en-us/azure/azure-stack/azure-stack-add-new-user-aad). This value is used by the test to perform tenant level operations such as deploying templates to provision resources (VM’s, storage accounts etc.) and execute workloads.
+Service Administrator User             | Azure Active Directory Admin of the AAD Directory Tenant specified during Azure Stack deployment. Search for **AADTenant** in the configuration file and select the value in the `UniqueName` tag in the configuration file
 
 ### Sanity checks before kicking off tests
 As mentioned earlier, the tests that get executed perform remote operations. It is therefore crucial that the machine from where the tests are being launched has access to the Azure Stack endpoints. Otherwise the test will be aborted.
