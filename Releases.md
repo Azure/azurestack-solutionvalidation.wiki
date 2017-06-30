@@ -1,4 +1,11 @@
 # **2017-06-19** 
+_Version 2.1.1_
+
+**Few bug fixes and improvements**
+* Complete Support for `stampinfoproperties.json` on VaaS Portal [Test Parameters](https://github.com/Azure/azurestack-solutionvalidation/wiki/Azure-Stack-Validation-as-a-Service-%28VaaS%29-Test-Parameters)
+* Improvements and fixes in Cloud Simulation Engine Suite
+
+# **2017-06-19** 
 _Version 2.1.0_
 
 **Few bug fixes and improvements**
