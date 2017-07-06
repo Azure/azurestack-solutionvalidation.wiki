@@ -16,6 +16,7 @@
 **Suites**
 
 * [[Fault Engine|Azure-Stack-Validation-as-a-Service-(VaaS)-Fault-Engine-Execution]]
+* [[Cloud Simulation Engine|Cloud-Simulation-Engine]]
 
 **Releases**
 
