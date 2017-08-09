@@ -27,7 +27,7 @@ Once, started continue with below steps.
 * To check system health status, visit https://adminportal.EXTERNALFQDN on the DVM machine. You need to fix warnings and errors before launching a test.
 * Select the `Fault Injection Engine` from the Test Selection Page and click `Edit` link to edit parameters.
 
-![faultengineparameters](https://vaasexternaldependencies.blob.core.windows.net/github/faultengineinjectionparameters.PNG)
+[[images/faultengineinjectionparameters.PNG]]
 
 * Specify the name of the fault to execute or `*` to execute all automated faults. See “Fault and Resource Matrix” section below for more information on the value to specify.
 
@@ -43,7 +43,7 @@ Once, started continue with below steps.
 
 * Click Next and Submit the Test for execution. Once, submitted you can click on the submission link below to navigate to the test pass.
 
-![submissionaccepted](https://vaasexternaldependencies.blob.core.windows.net/github/submissionaccepted.png)
+[[images/submissionaccepted.png]]
 
 ## Fault and Resource Matrix
 The Fault Engine test supports both hardware and software/infrastructure faults on various resources. The below tables provide a list of faults available in each category.
@@ -55,7 +55,7 @@ Hardware faults currently require manual intervention. When the Fault Engine tes
 
 Example below. 
 
-![samplemanualhardwarefault](https://vaasexternaldependencies.blob.core.windows.net/github/samplemanualhardwarefault.png)
+[[images/samplemanualhardwarefault.png]]
 
 Follow the instructions on the GUI to execute the fault. 
 * Provide the name of the resource being faulted e.g. Name/Id to identify the HBA storage controller
