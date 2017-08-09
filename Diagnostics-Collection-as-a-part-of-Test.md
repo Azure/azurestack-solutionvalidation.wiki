@@ -25,7 +25,7 @@ Make sure to select type of storage account as **Blob Storage**
 ### Providing the Blob service SAS URL to test
 * When scheduling test, click edit and specify the above saved "Blob service SAS URL" for "AzureStorageConnection" parameter
 
-![Example](https://vaasexternaldependencies.blob.core.windows.net/github/specifyingconnectionstring.jpg)
+[[images/specifyingconnectionstring.jpg]]
 
 * Click save and proceed
 
