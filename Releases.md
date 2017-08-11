@@ -1,3 +1,18 @@
+# **2017-08-11** 
+_Version 2.2.2_
+
+**Automatic Product Diagnostic logs ingestion to Microsoft diagnostics store**
+* Any test launched with [diagnostics connection string parameter](https://github.com/Azure/azurestack-solutionvalidation/wiki/Diagnostics-Collection-as-a-part-of-Test) will automatically get all Azure Stack logs ingested into Microsoft diagnostics store. This enables quick analysis for product failures without having to copy over logs.
+
+**Validation Collateral Update**
+* A new test “Storage Data-path Operations” has been added to Test Pass Workflow. This test performs various data operations against Azure Stack Storage Tables, Blobs and Queues. Reliability version of this test will be added in later iteration. 
+* Few fixes were made in SDK test collateral based on product changes in recent build
+
+**Automation (PowerShell)**
+* Launcher [Script](https://github.com/Azure/azurestack-solutionvalidation/wiki/Launching-VaaS-E2E-Script) now supports execution of Reliability or multiple categories. Support for overriding certain parameters when scheduling is also supported. For running multiple categories, pass a comma separated list e.g. -VaaSTestCategory Functional,Integration
+* Few bug fixes were made after Azure service fabric SDK updates.
+* Pre-requisite [Script (VaaSPreReqs.psm1)](https://github.com/Azure/azurestack-solutionvalidation/wiki/Azure-Stack-Validation-as-a-Service-%28VaaS%29-On-Premise-Agent) has been updated to support PIR Image uploading from local path. This can help in scenarios where access to OS VHD Azure Blob location is slow which degrades the performance of pre-requisite installation. 
+
 # **2017-06-30** 
 _Version 2.1.1_
 
