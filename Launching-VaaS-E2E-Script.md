@@ -2,7 +2,7 @@ VaaS test passes can be launched using the LaunchVaaSTests.ps1 script. This scri
 
 * Installing pre-requisites
 * Installing and starting the on premise agent
-* Launching a category of tests (e.g. CI, Integration, or Functional)
+* Launching a category of tests (e.g. Integration, Functional, Reliability or multiple comma seperated)
 * Reporting of test pass results - monitoring and report file generation
 
 **Perform these steps from an Admin PowerShell window to launch a VaaS test pass:**
@@ -12,7 +12,7 @@ VaaS test passes can be launched using the LaunchVaaSTests.ps1 script. This scri
 ```
 New-Item -ItemType Directory -Path <VaaSLaunchDirectory>
 Set-Location <VaaSLaunchDirectory>
-Invoke-WebRequest -Uri https://vaastestpacksprodeastus.blob.core.windows.net/packages/Microsoft.VaaS.Scripts.2.1.1.nupkg -OutFile "LaunchVaaS.zip"
+Invoke-WebRequest -Uri https://vaastestpacksprodeastus.blob.core.windows.net/packages/Microsoft.VaaS.Scripts.2.2.2.nupkg -OutFile "LaunchVaaS.zip"
 Expand-Archive -Path ".\LaunchVaaS.zip" -DestinationPath .\ -Force
 ```
 
@@ -27,12 +27,9 @@ $TenantAdminCreds = New-Object System.Management.Automation.PSCredential "<Tenan
                       -VaaSAccountTenantId <VaaSAccountTenantId> `
                       -VaaSSolutionName <VaaSSolutionName> `
                       -VaaSTestPassName <VaaSTestPassName> `
-                      -AadTenantId <AadTenantId> `
-                      -VaaSTestCategory CI `
-                      -MaxDurationInHrs 10 `
+                      -VaaSTestCategories Integration,Functional `
+                      -MaxScriptWaitTimeInHours 12 `
                       -ServiceAdminCreds $ServiceAdminCreds `
-                      -TenantAdminCreds $TenantAdminCreds `
-                      -ExternalFqdn <ExternalFqdn> `
-                      -Region <Region>
+                      -TenantAdminCreds $TenantAdminCreds
 ```
 Learn more about the parameters [here](https://github.com/Azure/azurestack-solutionvalidation/wiki/Azure-Stack-Validation-as-a-Service-(VaaS)-Test-Parameters).
