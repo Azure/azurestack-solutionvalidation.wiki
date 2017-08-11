@@ -22,9 +22,9 @@ It is not recommended to use a machine that is part of or hosted on the Azure St
 
 **Download**
 ```
-Invoke-WebRequest -Uri "https://vaastestpacksprodeastus.blob.core.windows.net/packages/Microsoft.VaaSOnPrem.TaskEngineHost.2.1.1.nupkg" -outfile "OnPremAgent.zip"
-Expand-Archive -Path ".\OnPremAgent.zip" -DestinationPath VaaSOnPremAgent.2.1.1 -Force
-Set-Location VaaSOnPremAgent.2.1.1\lib\net46
+Invoke-WebRequest -Uri "https://vaastestpacksprodeastus.blob.core.windows.net/packages/Microsoft.VaaSOnPrem.TaskEngineHost.2.2.2.nupkg" -outfile "OnPremAgent.zip"
+Expand-Archive -Path ".\OnPremAgent.zip" -DestinationPath VaaSOnPremAgent.2.2.2 -Force
+Set-Location VaaSOnPremAgent.2.2.2\lib\net46
 ```
 
 **Install ALL pre-requisites**
@@ -35,7 +35,11 @@ Install-VaaSPrerequisites -AadTenantId $AadTenantId `
                           -ServiceAdminCreds $ServiceAdminCreds `
                           -ArmEndpoint https://adminmanagement.$ExternalFqdn `
                           -Region $Region
+
 ```
+
+`Note: Pre-requisite installation performs PIR image (OS VHD) copy from Azure blob storage to your Azure Stack storage. If you are experiencing slow network transfer speed, you can alternatively download these OS VHD's once to your internal lab share (see below appendix) and specify the parameter `**`-LocalPackagePath <FileShareOrLocalPath>`**`, when executing cmdlet `**`Install-VaaSPrerequisites`**`, where FileShareOrLocalPath is the path containing the downloaded VHDs.`
+
 **Install minimal pre-requisites needed for Fault Injection Testing**
 ```
 Import-Module .\VaaSPreReqs.psm1 -Force
@@ -58,6 +62,24 @@ If you don’t see any errors reported, then the Agent started successfully. The
 `Heartbeat Callback at 11/8/2016 4:45:38 PM`
 
 Note, an agent is identified uniquely by its name. By default, it uses the FQDN name of the machine from where it was started. You should then minimize the window to avoid any accidental clicks on it.
+
+### Appendix
+
+* **Downloading PIR Image (OS VHDs) to internal share**
+
+Download AzCopy from https://vaasexternaldependencies.blob.core.windows.net/prereqcomponents/AzCopy.zip
+<br>
+Extract AzCopy.zip and change to the directory containing AzCopy.exe
+<br>
+<br>
+In PowerShell Admin window execute below where `LocalFileShare` is share path or local path:
+```
+.\azcopy.exe /Source:’https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container’ Dest:'<LocalFileShare>' /Pattern:'WindowsServer2012R2DatacenterEval.vhd' /NC:12 /V:azcopylog.log /Y
+.\azcopy.exe /Source:’https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container’ Dest:'<LocalFileShare>' /Pattern:'Server2016DatacenterFullEval.vhd' /NC:12 /V:azcopylog.log /Y
+.\azcopy.exe /Source:’https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container’ Dest:'<LocalFileShare>' /Pattern:'Ubuntu1404LTS.vhd' /NC:12 /V:azcopylog.log /Y
+.\azcopy.exe /Source:’https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container’ Dest:'<LocalFileShare>' /Pattern:'Ubuntu1604LTS.vhd' /NC:12 /V:azcopylog.log /Y
+```
+
 
 ### Troubleshooting
 
