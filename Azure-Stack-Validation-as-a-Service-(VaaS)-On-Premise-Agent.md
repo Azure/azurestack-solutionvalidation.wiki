@@ -74,10 +74,10 @@ Extract AzCopy.zip and change to the directory containing AzCopy.exe
 <br>
 In PowerShell Admin window execute below where `LocalFileShare` is share path or local path:
 ```
-.\azcopy.exe /Source:’https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container’ Dest:'<LocalFileShare>' /Pattern:'WindowsServer2012R2DatacenterEval.vhd' /NC:12 /V:azcopylog.log /Y
-.\azcopy.exe /Source:’https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container’ Dest:'<LocalFileShare>' /Pattern:'Server2016DatacenterFullEval.vhd' /NC:12 /V:azcopylog.log /Y
-.\azcopy.exe /Source:’https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container’ Dest:'<LocalFileShare>' /Pattern:'Ubuntu1404LTS.vhd' /NC:12 /V:azcopylog.log /Y
-.\azcopy.exe /Source:’https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container’ Dest:'<LocalFileShare>' /Pattern:'Ubuntu1604LTS.vhd' /NC:12 /V:azcopylog.log /Y
+.\azcopy.exe /Source:’https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container’ /Dest:'<LocalFileShare>' /Pattern:'WindowsServer2012R2DatacenterEval.vhd' /NC:12 /V:azcopylog.log /Y
+.\azcopy.exe /Source:’https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container’ /Dest:'<LocalFileShare>' /Pattern:'Server2016DatacenterFullEval.vhd' /NC:12 /V:azcopylog.log /Y
+.\azcopy.exe /Source:’https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container’ /Dest:'<LocalFileShare>' /Pattern:'Ubuntu1404LTS.vhd' /NC:12 /V:azcopylog.log /Y
+.\azcopy.exe /Source:’https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container’ /Dest:'<LocalFileShare>' /Pattern:'Ubuntu1604LTS.vhd' /NC:12 /V:azcopylog.log /Y
 ```
 
 
