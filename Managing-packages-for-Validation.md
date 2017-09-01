@@ -1,4 +1,4 @@
-When using `Package Validation` workflow to validate a package, you will need to specify a package URI to an **Azure Storage blob**.
+When using `Package Validation` workflow to validate a package, you will need to specify a package URI to an **Azure Storage blob**. An 'Azure Storage Blob' is hosted in the Azure public cloud (and not on your AzureStack environment).
 
 `Note: Maximum size of package must be 10GB`
 
