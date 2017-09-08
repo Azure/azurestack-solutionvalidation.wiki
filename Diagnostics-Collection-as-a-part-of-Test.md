@@ -17,7 +17,7 @@ Make sure to select type of storage account as **Blob Storage**
 * Navigate to the storage account created in the above step and select it
 * On the left blade look for **Shared access signature** under **Settings** and click on it
 * Check only "Blob" from **Allowed Services options** (uncheck remaining)
-* Check "Container" and "Object" from **Allowed resource types**
+* Check "Service", "Container" and "Object" from **Allowed resource types**
 * Check "Read", "Write", "List", "Add", "Create" from **Allowed permissions**
 * Select **Start time** as current time and **End time** as 4 days depending on how long the test pass will go for
 * Click on "**Generate SAS**" and save the "Blob service SAS URL" string
