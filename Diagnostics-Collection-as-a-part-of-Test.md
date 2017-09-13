@@ -8,12 +8,7 @@ To create a storage account, follow the "**Create a storage account**" steps ONL
 
 Make sure to select type of storage account as **Blob Storage**
 
-### Provision a storage container
-* Navigate to the storage account created in the above step and select it
-* On the left blade look for **Containers** under **Blob Service** and click on it
-* Click on the "**+ Container**" option on the top menu and provide a name for the container e.g. vaasdiagnostics
-
-### Generating SAS connection string for container
+### Generating SAS connection string for Blob Service
 * Navigate to the storage account created in the above step and select it
 * On the left blade look for **Shared access signature** under **Settings** and click on it
 * Check only "Blob" from **Allowed Services options** (uncheck remaining)
