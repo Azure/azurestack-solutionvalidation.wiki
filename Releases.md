@@ -1,3 +1,14 @@
+# **2017-09-25** 
+_Version 3.0.0_
+
+**Service Updates:**
+* Diagnostics Collection: Collecting diagnostics logs will only require you to provide the storage connection string and not the container name. 
+* Bug Fixes: A few bug fixes in Portal UI
+
+**Test Collateral:**
+* An alpha versions of the BCDR and FRU tests: New tests for BCDR and FRU will be made available “Test Pass Workflow”. These tests are not required. They are in preview and will change going forward. If these tests are scheduled the results will be displayed on the results page. 
+* Bug Fixes: Some logging and bugs fixes were made to improve test stability. 
+
 # **2017-08-11** 
 _Version 2.2.2_
 
