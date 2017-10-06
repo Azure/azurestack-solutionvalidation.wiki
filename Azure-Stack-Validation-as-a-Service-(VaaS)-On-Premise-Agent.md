@@ -77,7 +77,7 @@ In PowerShell Admin window execute below where `LocalFileShare` is share path or
 .\azcopy.exe /Source:’https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container’ /Dest:'<LocalFileShare>' /Pattern:'WindowsServer2012R2DatacenterEval.vhd' /NC:12 /V:azcopylog.log /Y
 .\azcopy.exe /Source:’https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container’ /Dest:'<LocalFileShare>' /Pattern:'Server2016DatacenterFullEval.vhd' /NC:12 /V:azcopylog.log /Y
 .\azcopy.exe /Source:’https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container’ /Dest:'<LocalFileShare>' /Pattern:'Ubuntu1404LTS.vhd' /NC:12 /V:azcopylog.log /Y
-.\azcopy.exe /Source:’https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container’ /Dest:'<LocalFileShare>' /Pattern:'Ubuntu1604LTS-20170619.1.vhd' /NC:12 /V:azcopylog.log /Y
+.\azcopy.exe /Source:’https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container’ /Dest:'<LocalFileShare>' /Pattern:'Ubuntu1604-20170619.1.vhd' /NC:12 /V:azcopylog.log /Y
 ```
 
 
