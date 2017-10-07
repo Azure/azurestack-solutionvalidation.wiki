@@ -6,8 +6,17 @@ _Version 3.0.0_
 * Bug Fixes: A few bug fixes in Portal UI
 
 **Test Collateral:**
-* An alpha versions of the BCDR and FRU tests: New tests for BCDR and FRU will be made available “Test Pass Workflow”. These tests are not required. They are in preview and will change going forward. If these tests are scheduled the results will be displayed on the results page. 
+* An alpha versions of new tests for the admin and user portal as well as patch and update are available with this update. These tests are available in the “Test Pass Workflow”. These tests are not required. They are in preview and will change going forward. If these tests are scheduled the results will be displayed on the results page. 
 * Bug Fixes: Some logging and bugs fixes were made to improve test stability. 
+
+**Workflow:** Testpass
+
+|Target Service	|Category	|Test Name	|Test Summary
+|:--------------|:--------------|:--------------|:------------|
+|Multiple	|Functional	|MasAdmin UI Test Suite	|UI test for admin portal
+|Multiple	|Functional	|Katal UI Test Suite	|UI test for tenant portal
+|Multiple	|Functional	|Patch and Update Test Suite	|Test to exercise the solution patching mechanism
+
 
 # **2017-08-11** 
 _Version 2.2.2_
