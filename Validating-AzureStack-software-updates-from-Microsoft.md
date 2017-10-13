@@ -6,7 +6,7 @@ Validation testing of new solutions or updates to existing solutions must use th
 # Instructions
 **1.	Ensure that the correct update has been applied.**
 
-**2.	Check system health status, visit https://adminportal.EXTERNALFQDN  on the DVM machine. Fix warnings and errors before launching any tests.**
+**2.	Check system health status, visit https://adminportal.EXTERNALFQDN  on the DVM machine. _Fix warnings and errors before launching any tests._**
 
 **3.	Go to the VaaS portal and add a new Solution using the “Add Solution” button or select an existing Solution.**
 
