@@ -4,7 +4,7 @@
 
 **Using VaaS**
 
-*[[Validating AzureStack software updates from Microsoft]]
+* [[Validating AzureStack software updates from Microsoft]]
 
 **VaaS**
 
