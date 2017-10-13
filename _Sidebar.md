@@ -2,11 +2,11 @@
 
 * [[Home]]
 
-**Using VaaS**
+**VaaS User Documentation**
 
 * [[Validating AzureStack software updates from Microsoft]]
 
-**VaaS**
+**VaaS Product Documentation**
 
 * [[On-Premise Agent|Azure-Stack-Validation-as-a-Service-(VaaS)-On-Premise-Agent]]
 * [[Azure Stack Test Parameters|Azure-Stack-Validation-as-a-Service-(VaaS)-Test-Parameters]]
