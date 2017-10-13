@@ -2,6 +2,10 @@
 
 * [[Home]]
 
+**Using VaaS**
+
+*[[Validating AzureStack software updates from Microsoft]]
+
 **VaaS**
 
 * [[On-Premise Agent|Azure-Stack-Validation-as-a-Service-(VaaS)-On-Premise-Agent]]
