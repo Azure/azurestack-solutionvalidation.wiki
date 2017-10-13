@@ -4,14 +4,17 @@ The following instructions are intended for use in validating Microsoft software
 Validation testing of new solutions or updates to existing solutions must use the “Validation” workflow in the [Validation as a Service portal](https://azurestackvalidation.com/azurestackvalidation.com/). 
 
 # Instructions
-1.	Ensure that the correct update has been applied. 
-2.	Check system health status, visit https://adminportal.EXTERNALFQDN  on the DVM machine. Fix warnings and errors before launching any tests.
-3.	Go to the VaaS portal and add a new Solution using the “Add Solution” button or select an existing Solution. 
-4.	Navigate to the “Validation” workflow and “Start” a new run.
+**1.	Ensure that the correct update has been applied.**
+
+**2.	Check system health status, visit https://adminportal.EXTERNALFQDN  on the DVM machine. Fix warnings and errors before launching any tests.**
+
+**3.	Go to the VaaS portal and add a new Solution using the “Add Solution” button or select an existing Solution.**
+
+**4.	Navigate to the “Validation” workflow and “Start” a new run.**
 
 **Note:** It is strongly recommended that diagnostic logging be enabled for validation runs. Instructions on how to enable logging are here.
 
-5.	Complete the required fields and select “Submit”
+**5.	Complete the required fields and select “Submit”**
 
 **Note:** It is required that a JSON with the environment variables be used to complete the input for the run to avoid mistakes. Information on how to create that JSON file is available here.
  
@@ -21,7 +24,7 @@ Validation testing of new solutions or updates to existing solutions must use th
 
 **Note 2:** Always select the “Update MAS Version” when testing an incremental Azure Stack build.
 
-6.	Run the tests. 
+**6.	Run the tests.**
 
 All tests should complete in around 24 hours and with “pass” as the result. If any of the tests “fail” file a bug and notify Microsoft.
 
