@@ -44,4 +44,4 @@ Update MAS version should be run when there is a Microsoft software update to th
 This section contains known issues with Validation test runs.
 
 ### Error Message: Azure Stack Activation Required
-There is a known issue with the Validation as a Service portal reporting that activation is required. This error can be ignored. 
+There is a known issue with the Azure Stack administrative portal reporting that activation is required after deployment. This error can be ignored. 
