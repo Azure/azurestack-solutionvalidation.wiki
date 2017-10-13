@@ -12,11 +12,11 @@ Validation testing of new solutions or updates to existing solutions must use th
 
 **4.	Navigate to the “Validation” workflow and “Start” a new run.**
 
-**Note:** It is strongly recommended that diagnostic logging be enabled for validation runs. Instructions on how to enable logging are here.
+**Note:** It is strongly recommended that diagnostic logging be enabled for validation runs. Instructions on how to enable logging are [here](https://github.com/Azure/azurestack-solutionvalidation/wiki/Diagnostics-Collection-as-a-part-of-Test).
 
 **5.	Complete the required fields and select “Submit”**
 
-**Note:** It is required that a JSON with the environment variables be used to complete the input for the run to avoid mistakes. Information on how to create that JSON file is available here.
+**Note:** It is required that a JSON with the environment variables be used to complete the input for the run to avoid mistakes. Information on how to create that JSON file is available [here](https://github.com/Azure/azurestack-solutionvalidation/wiki/Azure-Stack-Validation-as-a-Service-%28VaaS%29-Test-Parameters).
  
 [[images/TestSelectionUI.PNG]]
 
