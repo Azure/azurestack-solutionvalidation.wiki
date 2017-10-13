@@ -15,7 +15,7 @@ Validation testing of new solutions or updates to existing solutions must use th
 
 **Note:** It is required that a JSON with the environment variables be used to complete the input for the run to avoid mistakes. Information on how to create that JSON file is available here.
  
-![alt text](https://github.com/"TestSelectionUI.png")
+[[images/TestSelectionUI.PNG]]
 
 **Note 1:** An OEM Extension package must be specified for every Validation run. You should specify the OEM package installed on the solution when deploying the AzureStack Update.
 
