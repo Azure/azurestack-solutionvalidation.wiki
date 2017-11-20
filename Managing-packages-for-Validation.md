@@ -15,6 +15,7 @@ Make sure to select type of storage account as **Blob Storage**
 `Note: The above steps need to be done only once. The same container can be re-used for later validations`
 
 ### Upload Package
+* If your package contains multiple files, compress it into a `.zip` file
 * Upload your package, to validate, by selecting the provisioned container and clicking the "**Upload**" menu item on the top menu bar
 * Specify the file to upload and keep defaults for Blob type (i.e. **Block Blob**) and Block size
 
@@ -33,13 +34,8 @@ Make sure to select type of storage account as **Blob Storage**
 * Check "Container" and "Object" from **Allowed resource types**
 * Check "Read", "List", from **Allowed permissions**
 * Select **Start time** as current time and **End time** as 1 hour depending on how long the test pass will go for
-* Click on "**Generate SAS**" and save the "Blob service SAS URL" string
-* Add the container name and package path as the last `URL` segment in the `URL` string. 
-
-E.g. if your package name is `mypackage.msi` and generated SAS string is 
-
-https://`storageaccountname`.blob.core.windows.net/?sv=2016-05-31&ss=b&srt=co&sp=rl&se=2017-05-11T21:41:05Z&st=2017-05-11T13:41:05Z&spr=https
-
-**make it**
-
-https://`storageaccountname`.blob.core.windows.net/`containername`/**mypackage.msi**?sv=2016-05-31&ss=b&srt=co&sp=rl&se=2017-05-11T21:41:05Z&st=2017-05-11T13:41:05Z&spr=https
+* Click on "**Generate SAS**" and save the "Blob service SAS URL" string, which should look like this:
+<pre>https://storageaccountname.blob.core.windows.net/?sv=2016-05-31&ss=b&srt=co&sp=rl&se=2017-05-11T21:41:05Z&st=2017-05-11T13:41:05Z&spr=https</pre>
+* Modify the generated SAS URL to include the container name and the name of your package:
+<pre>https://storageaccountname.blob.core.windows.net/<b>containername</b>/<b>mypackage.zip</b>?sv=2016-05-31&ss=b&srt=co&sp=rl&se=2017-05-11T21:41:05Z&st=2017-05-11T13:41:05Z&spr=https</pre>
+* This is the `URL` to specify to VaaS
