@@ -2,13 +2,11 @@
 _Version 3.1.0_
 
 **Service Updates:**
-* ApDex Score: An ApDex score will display for CloudSimulation runs in the Portal UI when the following conditions have been met:
+* Apdex Score: An Apdex score will display for CloudSimulation runs in the Portal UI when the following conditions have been met:
+  1. Fiddler has been installed on the node running the test agent. See the instructions for installing the On-Premise agent [here.](https://github.com/Azure/azurestack-solutionvalidation/wiki/Azure-Stack-Validation-as-a-Service-(VaaS)-On-Premise-Agent)
+  2. The MaxFiddlerCaptureSizeInMB parameter for the CloudSimulation has been set to a value of 10 or greater.
 
- 1. Fiddler has been installed on the node running the test agent. See the instructions for installing the On-Premise agent [here.](https://github.com/Azure/azurestack-solutionvalidation/wiki/Azure-Stack-Validation-as-a-Service-(VaaS)-On-Premise-Agent)
-
- 2. The MaxFiddlerCaptureSizeInMB parameter for the CloudSimulation has been set to a value of 10 or greater.
-
-Additional details about ApDex and it's use in CloudSimulation available [here.](https://github.com/Azure/azurestack-solutionvalidation/wiki/Cloud-Simulation-Engine)
+  Additional details about Apdex and its use in CloudSimulation available [here.](https://github.com/Azure/azurestack-solutionvalidation/wiki/Cloud-Simulation-Engine)
 
 * Bug Fixes: Internal optimization and minor updates to the Portal UI.
 
