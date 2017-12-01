@@ -1,4 +1,4 @@
-# **2017-11-30** 
+# **2017-11-30**
 _Version 3.1.0_
 
 **Service Updates:**
@@ -10,16 +10,18 @@ _Version 3.1.0_
 
 * Bug Fixes: Internal optimization and minor updates to the Portal UI.
 
-# **2017-09-25** 
+* Note: This update does not include an update to the VaaS On-Premise-Agent. The agent remains version 3.0.0.
+
+# **2017-09-25**
 _Version 3.0.0_
 
 **Service Updates:**
-* Diagnostics Collection: Collecting diagnostics logs will only require you to provide the storage connection string and not the container name. 
+* Diagnostics Collection: Collecting diagnostics logs will only require you to provide the storage connection string and not the container name.
 * Bug Fixes: A few bug fixes in Portal UI
 
 **Test Collateral:**
-* An alpha versions of new tests for the admin and user portal as well as patch and update are available with this update. These tests are available in the “Test Pass Workflow”. These tests are not required. They are in preview and will change going forward. If these tests are scheduled the results will be displayed on the results page. 
-* Bug Fixes: Some logging and bugs fixes were made to improve test stability. 
+* An alpha versions of new tests for the admin and user portal as well as patch and update are available with this update. These tests are available in the “Test Pass Workflow”. These tests are not required. They are in preview and will change going forward. If these tests are scheduled the results will be displayed on the results page.
+* Bug Fixes: Some logging and bugs fixes were made to improve test stability.
 
 **Workflow:** Testpass
 
@@ -30,22 +32,22 @@ _Version 3.0.0_
 |Multiple	|Functional	|Patch and Update Test Suite	|Test to exercise the solution patching mechanism
 
 
-# **2017-08-11** 
+# **2017-08-11**
 _Version 2.2.2_
 
 **Automatic Product Diagnostic logs ingestion to Microsoft diagnostics store**
 * Any test launched with [diagnostics connection string parameter](https://github.com/Azure/azurestack-solutionvalidation/wiki/Diagnostics-Collection-as-a-part-of-Test) will automatically get all Azure Stack logs ingested into Microsoft diagnostics store. This enables quick analysis for product failures without having to copy over logs.
 
 **Validation Collateral Update**
-* A new test “Storage Data-path Operations” has been added to Test Pass Workflow. This test performs various data operations against Azure Stack Storage Tables, Blobs and Queues. Reliability version of this test will be added in later iteration. 
+* A new test “Storage Data-path Operations” has been added to Test Pass Workflow. This test performs various data operations against Azure Stack Storage Tables, Blobs and Queues. Reliability version of this test will be added in later iteration.
 * Few fixes were made in SDK test collateral based on product changes in recent build
 
 **Automation (PowerShell)**
 * Launcher [Script](https://github.com/Azure/azurestack-solutionvalidation/wiki/Launching-VaaS-E2E-Script) now supports execution of Reliability or multiple categories. Support for overriding certain parameters when scheduling is also supported. For running multiple categories, pass a comma separated list e.g. -VaaSTestCategory Functional,Integration
 * Few bug fixes were made after Azure service fabric SDK updates.
-* Pre-requisite [Script (VaaSPreReqs.psm1)](https://github.com/Azure/azurestack-solutionvalidation/wiki/Azure-Stack-Validation-as-a-Service-%28VaaS%29-On-Premise-Agent) has been updated to support PIR Image uploading from local path. This can help in scenarios where access to OS VHD Azure Blob location is slow which degrades the performance of pre-requisite installation. 
+* Pre-requisite [Script (VaaSPreReqs.psm1)](https://github.com/Azure/azurestack-solutionvalidation/wiki/Azure-Stack-Validation-as-a-Service-%28VaaS%29-On-Premise-Agent) has been updated to support PIR Image uploading from local path. This can help in scenarios where access to OS VHD Azure Blob location is slow which degrades the performance of pre-requisite installation.
 
-# **2017-06-30** 
+# **2017-06-30**
 _Version 2.1.1_
 
 **Few bug fixes and improvements**
@@ -53,7 +55,7 @@ _Version 2.1.1_
 * Improvements and fixes in Cloud Simulation Engine Suite
 * Linux VHD Upload fix in Canary VaaS
 
-# **2017-06-19** 
+# **2017-06-19**
 _Version 2.1.0_
 
 **Few bug fixes and improvements**
@@ -61,13 +63,13 @@ _Version 2.1.0_
 * Enhanced logging in validation suites
 * Refining Cloud simulation engine suite list
 
-# **2017-06-09** 
+# **2017-06-09**
 _Version 2.0.0_
 
 **Solution Validation & Package Signing Workflow**
 
 This is the workflow you will use to validate your solution or package. You can also use this to get your packages signed. The workflow can only be executed via Portal in this release (i.e. no powerShell support).
-Please check with vaashelp for any further questions or demo requests. 
+Please check with vaashelp for any further questions or demo requests.
 
 **Cloud Simulation Engine**
 
@@ -98,7 +100,7 @@ Cloud Simulation Engine Suite runs for days. While it is running you can monitor
 * 	Launcher Script [here](https://github.com/Azure/azurestack-solutionvalidation/wiki/Launching-VaaS-E2E-Script)
 
 
-# **2017-05-02** 
+# **2017-05-02**
 _Version 1.3.6_
 
 **Optimizing Pre-requisite Installation**
@@ -113,11 +115,11 @@ _Version 1.3.6_
 * Making region mandatory parameter
 
 
-# **2017-04-15** 
+# **2017-04-15**
 _Version 1.2.5_
 
 **VaaS Service & Portal**
-* Test Execution Duration on Test Summary Page 
+* Test Execution Duration on Test Summary Page
 * Support for Organizational Sign-in on VaaS Portal
      * Your organization must already be on-boarded to Azure AD. A quick way to test this is to see if you can access Azure [portal](https://portal.azure.com/) using your organizational creds.
      * Organizational user must be added into the Azure AD tenant _registered with VaaS_ (i.e. as guest/external user) and assigned the role.
@@ -131,7 +133,7 @@ _Version 1.2.5_
 * Capturing build number in [Report](https://github.com/Azure/azurestack-solutionvalidation/wiki/Generating-test-pass-Report)
 
 
-# **2017-03-30** 
+# **2017-03-30**
 _Version 1.1.4_
 
 **VaaS Service & Portal**
@@ -141,11 +143,11 @@ _Version 1.1.4_
 * Few bugs fixes
 
 **VaaS PowerShell**
-* End to End [Launcher Script](https://github.com/Azure/azurestack-solutionvalidation/wiki/Launching-VaaS-E2E-Script) is back. 
+* End to End [Launcher Script](https://github.com/Azure/azurestack-solutionvalidation/wiki/Launching-VaaS-E2E-Script) is back.
 * Generate [report](https://github.com/Azure/azurestack-solutionvalidation/wiki/Generating-test-pass-Report) cmdlet.
 
 
-# **2017-03-01** 
+# **2017-03-01**
 _Version 1.0.3_
 
 **VaaS Service & Portal**
@@ -156,8 +158,8 @@ _Version 1.0.3_
 
 **VaaS On-Premise Agent**
 * Support for executing with out-bound connectivity only
-* Resiliency Improvements 
-* Enhanced Pre-req installation 
+* Resiliency Improvements
+* Enhanced Pre-req installation
 * Test Parameter validation before kicking off tests
 
 **VaaS PowerShell [Cmdlets](https://www.powershellgallery.com/packages/AzureStackVaaS/)**
