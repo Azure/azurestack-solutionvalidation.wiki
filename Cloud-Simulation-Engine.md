@@ -4,7 +4,7 @@
 
 1. <a href="#overview">Overview</a>
 2. <a href="#execution">Execution</a>
-3. <a href="#ApDex Score">ApDex Score</a>
+3. <a href="#apdexscore">ApDex Score</a>
 4. <a href="#DataCollection">Data Collection</a>
 
 <a name="overview" />
@@ -19,7 +19,7 @@ The Cloud Simulation Engine Suite offered via VaaS performs this validation of p
 
 ## Execution Steps
 
-<a name="apdex score" />
+<a name="apdexscore" />
 
 ## ApDex Score
 
@@ -37,9 +37,9 @@ We will experiment to find the right values, but in general F is about 3-4 times
 
 See more details on Apdex at [http://apdex.org](http://apdex.org)
 
-<a name="Data Collection" />
+<a name="DataCollection" />
 
-## DataCollection
+## Data Collection
 
 The existing FiddlerCapture assembly will be updated to capture session data and periodically calculate and output Apdex scores via Event Tracing for Windows events (ETW). The following settings will be stored in config:
 
