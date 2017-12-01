@@ -5,7 +5,7 @@
 1. <a href="#overview">Overview</a>
 2. <a href="#execution">Execution</a>
 3. <a href="#ApDex Score">ApDex Score</a>
-4. <a href="#Data Collection">Data Collection</a>
+4. <a href="#DataCollection">Data Collection</a>
 
 <a name="overview" />
 
@@ -39,7 +39,7 @@ See more details on Apdex at [http://apdex.org](http://apdex.org)
 
 <a name="Data Collection" />
 
-## Data Collection
+## DataCollection
 
 The existing FiddlerCapture assembly will be updated to capture session data and periodically calculate and output Apdex scores via Event Tracing for Windows events (ETW). The following settings will be stored in config:
 
