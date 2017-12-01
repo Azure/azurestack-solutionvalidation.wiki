@@ -33,7 +33,7 @@ Apdex =
 * F = the ‘failure’ threshold at which the performance is not acceptable, or the request has failed.
 <br>
 
-We will experiment to find the right values, but in general F is about 3-4 times T.  A good starting values may be 2 seconds and 8 seconds respectively and we will experiment with those values to determine what final Apdex scores mean in our runs. In general, the closer to 1 is better; so >.95 is considered excellent, and >.85 is good.  As we get experience using Apdex we’ll move away from using % passed SLA's and use Apdex.
+We will experiment to find the right values, but in general F is about 3-4 times T.  A good starting values may be 2 seconds and 8 seconds respectively and we will experiment with those values to determine what final Apdex scores mean in our runs. In general, the closer to 1 is better; so >.95 is considered excellent, and >.85 is good.  
 
 See more details on Apdex at [http://apdex.org](http://apdex.org)
 
