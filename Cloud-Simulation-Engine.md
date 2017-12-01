@@ -27,7 +27,7 @@ Test passes currently use pass/fail percentages to determine overall SLA and the
 Apdex calculates a score between 0 and 1 as a measure of performance an end user perceives.  The duration and result of HTTP requests is captured over time then used in the following formula:
 
 Apdex = 
-[[images/apdex_formula640.png]]
+[[images/apdex_formula450.png]]
 
 * T = the ‘tolerable’ threshold is the time that the user may perceive a slowdown, but still accepts the request.
 * F = the ‘failure’ threshold at which the performance is not acceptable, or the request has failed.
