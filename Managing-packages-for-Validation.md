@@ -23,8 +23,8 @@ Make sure to select type of storage account as **Blob Storage**
 #### Option 1: Using public read container
 `Note: This option opens up your container for anonymous read only access.`
 * Grant **public read access for blobs only** to container by following this [link](https://docs.microsoft.com/en-us/azure/storage/storage-manage-access-to-resources#grant-anonymous-users-permissions-to-containers-and-blobs) section `Grant anonymous users permissions to containers and blobs` ONLY
-* Then click the uploaded package in the container. This will open the `Blob Properties` blade
-* Copy the `URL` from the opened blade
+* Then right click the uploaded package in the container and select "Properties..."
+* Copy the `Uri` from the opened blade
 * This is the `URL` to specify to VaaS
 
 #### Option 2: Generating SAS connection string for container
