@@ -82,6 +82,8 @@ In PowerShell Admin window execute below where `LocalFileShare` is share path or
 
 * **PIR Image File Hash Value**
 
+You can use Get-HashFile cmdlet to get the hash value for the downloaded PIR image files.
+
 File Name | SHA256
 ----------|------------|
 WindowsServer2012R2DatacenterEval.vhd | CACE47285197E0AC07991CB1D7342D10F50B33F5C00DF3F5752907B1BB9A58F4
