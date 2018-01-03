@@ -80,7 +80,7 @@ In PowerShell Admin window execute below where `LocalFileShare` is share path or
 .\azcopy.exe /Source:'https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container' /Dest:'<LocalFileShare>' /Pattern:'Ubuntu1604-20170619.1.vhd' /NC:12 /V:azcopylog.log /Y
 ```
 
-* **PIR Image Hash values
+* **PIR Image File Hash Value**
 
 File Name | SHA256
 ----------|------------|
@@ -88,7 +88,7 @@ WindowsServer2012R2DatacenterEval.vhd | CACE47285197E0AC07991CB1D7342D10F50B33F5
 Server2016DatacenterFullEval.vhd | 9AF838F7EA7AFD1DCBD7CDD60F4707417108B9061864CA8721EDF767F5B47FAC
 Ubuntu1404LTS.vhd | B24CDD12352AAEBC612A4558AB9E80F031A2190E46DCB459AF736072742E20E0
 Ubuntu1604-20170619.1.vhd | 93EFB4527F413DD5A5D7FC8122210244D3EE3E9A60C9E916F43770E02AF01040
-```
+
 
 ### Troubleshooting
 
