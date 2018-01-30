@@ -1,3 +1,9 @@
+# **2018-01-30**
+_Version 3.1.0_
+
+**Test Collateral Update:**
+* An issue with the Compute SDK test that was causing Compute SDK failures on build 1712 have been resolved. Test Pass Workflow runs and Validation Workflow runs previously performed on build 1712 should pass.
+
 # **2017-11-30**
 _Version 3.1.0_
 
