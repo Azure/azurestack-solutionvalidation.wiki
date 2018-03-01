@@ -16,6 +16,7 @@ _Minimum_ - the solution is configured with the minimum supported number of node
 _Maximum_ - the solution is configured with the maximum supported number of nodes
 
 6. Provide **Environment** and **Common Test** parameters by following the instructions [here](https://github.com/Azure/azurestack-solutionvalidation/wiki/Azure-Stack-Validation-as-a-Service-%28VaaS%29-Test-Parameters). Environment parameters cannot be modified after creating the workflow.
+   1. The **diagnostics connection string** must follow the format specified in the [Diagnostics Collection](https://github.com/Azure/azurestack-solutionvalidation/wiki/Diagnostics-Collection-as-a-part-of-Test) article.
 
 7. (Optional) Specify tags for storing any custom metadata.
 
