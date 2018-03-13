@@ -14,7 +14,7 @@ Make sure to select type of storage account as **Blob Storage**
 * Check only "Blob" from **Allowed Services options** (uncheck remaining)
 * Check "Service", "Container" and "Object" from **Allowed resource types**
 * Check "Read", "Write", "List", "Add", "Create" from **Allowed permissions**
-* Select **Start time** as current time and **End time** as 4 days depending on how long the test pass will go for
+* Set **Start time** to the current time, and **End time** to 3 months from the current time
 * Click on "**Generate SAS**" and save the "Blob service SAS URL" string
 
 ### Providing the Blob service SAS URL to test
