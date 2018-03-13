@@ -1,9 +1,11 @@
+`Package Validation` is now available as a standalone workflow in the Validation as a Service Portal. This workflow must be used when making a request to sign an OEM Customization package.
+
 When using `Package Validation` workflow to validate a package, you will need to specify a package URI to an **Azure Storage blob**. An 'Azure Storage Blob' is hosted in the Azure public cloud (and not on your AzureStack environment).
 
 `Note: Maximum size of package must be 10GB`
 
 ### Provision a storage account
-To create a storage account, follow the "**Create a storage account**" steps ONLY in this [link](https://docs.microsoft.com/en-us/azure/storage/storage-create-storage-account#create-a-storage-account). 
+To create a storage account, follow the "**Create a storage account**" steps ONLY in this [link](https://docs.microsoft.com/en-us/azure/storage/storage-create-storage-account#create-a-storage-account).
 
 Make sure to select type of storage account as **Blob Storage**
 
