@@ -1,6 +1,6 @@
 # **2018-03-13**
 _Version 3.2.0_
-* In order to improve usability the OEM Customization Package signing functionality has been given a standalone workflow that is exposed in the Validation as a Service portal. This workflow must be used when requesting any OEM Customization Package to be signed.
+* The OEM customization package signing processs is now a standalone workflow in the Validation as a Service portal. This workflow must be used when requesting signatures on any OEM customization package.
 
 
 # **2018-01-30**
