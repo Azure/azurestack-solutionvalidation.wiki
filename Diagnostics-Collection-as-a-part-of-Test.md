@@ -26,7 +26,7 @@ When the SAS URL is within 30 days of expiry, you will be prompted for a new SAS
 1. Start any new workflow, or edit the common parameters of an existing workflow.
 1. Under **Common Test Parameters**, enter the blob service SAS URL in the **Diagnostics connection string** field.
 [[images/workflow_common-test-parameters_diagnosticsSasUri.png]]
-1. Click **Submit** to save your changes.
+1. The URL will be saved upon clicking **Submit**.
 
 #### Case 2: Individual test parameters
 Typically, you should not need to supply a connection string to an individual test. In the context of test parameters, the connection string is represented by the `DiagnosticsStorageConnection` parameter.
@@ -35,7 +35,7 @@ One exception includes rescheduling a test in a **Test Pass** workflow from the 
   1. Enter the blob service SAS URL in the `DiagnosticsStorageConnection` field.
   2. Click **Submit** to reschedule the test.
 
-Otherwise, depending on a particular test definition, the test may require you to enter a value independently of the common parameters, or allows you to override the common parameter value.
+Otherwise, depending on a particular test definition, the test may require you to enter a value independently of the common parameters, or may allow you to override the common parameter value.
   * For **Test Pass** workflows:
     1. When selecting tests to schedule, click the **Edit** link and enter the blob service SAS URL in the `DiagnosticsStorageConnection` field.
     1. Click **Save** and proceed. The test will be scheduled on **Submit**.
