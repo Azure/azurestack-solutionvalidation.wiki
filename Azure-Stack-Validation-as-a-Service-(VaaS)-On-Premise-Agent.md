@@ -23,8 +23,8 @@ It is not recommended to use a machine that is part of or hosted on the Azure St
 **Download**
 ```
 Invoke-WebRequest -Uri "https://vaastestpacksprodeastus.blob.core.windows.net/packages/Microsoft.VaaSOnPrem.TaskEngineHost.3.0.0.nupkg" -outfile "OnPremAgent.zip"
-Expand-Archive -Path ".\OnPremAgent.zip" -DestinationPath VaaSOnPremAgent.3.0.0 -Force
-Set-Location VaaSOnPremAgent.3.0.0\lib\net46
+Expand-Archive -Path ".\OnPremAgent.zip" -DestinationPath VaaSOnPremAgent.3.2.0 -Force
+Set-Location VaaSOnPremAgent.3.2.0\lib\net46
 ```
 
 **Install ALL pre-requisites**
@@ -74,11 +74,11 @@ Extract AzCopy.zip and change to the directory containing AzCopy.exe
 <br>
 In PowerShell Admin window execute below where `LocalFileShare` is share path or local path:
 ```
-.\azcopy.exe /Source:"https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container" /Dest:"<LocalFileShare>" /Pattern:"WindowsServer2012R2DatacenterEval.vhd" /NC:12 /V:azcopylog.log /Y
-.\azcopy.exe /Source:"https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container" /Dest:"<LocalFileShare>" /Pattern:"Server2016DatacenterFullEval.vhd" /NC:12 /V:azcopylog.log /Y
-.\azcopy.exe /Source:"https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container" /Dest:"<LocalFileShare>" /Pattern:"Ubuntu1404LTS.vhd" /NC:12 /V:azcopylog.log /Y
-.\azcopy.exe /Source:"https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container" /Dest:"<LocalFileShare>" /Pattern:"Ubuntu1604-20170619.1.vhd" /NC:12 /V:azcopylog.log /Y
-.\azcopy.exe /Source:"https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container" /Dest:"<LocalFileShare>" /Pattern:"Server2016DatacenterCoreEval0808.vhd" /NC:12 /V:azcopylog.log /Y
+.\azcopy.exe /Source:'https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container' /Dest:'<LocalFileShare>' /Pattern:'Server2016DatacenterFullBYOL.vhd' /NC:12 /V:azcopylog.log /Y
+.\azcopy.exe /Source:'https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container' /Dest:'<LocalFileShare>' /Pattern:'Server2016DatacenterCoreBYOL.vhd' /NC:12 /V:azcopylog.log /Y
+.\azcopy.exe /Source:'https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container' /Dest:'<LocalFileShare>' /Pattern:'WindowsServer2012R2DatacenterBYOL.vhd' /NC:12 /V:azcopylog.log /Y
+.\azcopy.exe /Source:'https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container' /Dest:'<LocalFileShare>' /Pattern:'Ubuntu1404LTS.vhd' /NC:12 /V:azcopylog.log /Y
+.\azcopy.exe /Source:'https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container' /Dest:'<LocalFileShare>' /Pattern:'Ubuntu1604-20170619.1.vhd' /NC:12 /V:azcopylog.log /Y
 ```
 
 * **PIR Image File Hash Value**
@@ -87,11 +87,11 @@ You can use Get-HashFile cmdlet to get the hash value for the downloaded PIR ima
 
 File Name | SHA256
 ----------|------------|
-WindowsServer2012R2DatacenterEval.vhd | CACE47285197E0AC07991CB1D7342D10F50B33F5C00DF3F5752907B1BB9A58F4
-Server2016DatacenterFullEval.vhd | 9AF838F7EA7AFD1DCBD7CDD60F4707417108B9061864CA8721EDF767F5B47FAC
+Server2016DatacenterFullBYOL.vhd | 6ED58DCA666D530811A1EA563BA509BF9C29182B902D18FCA03C7E0868F733E9
+WindowsServer2012R2DatacenterBYOL.vhd | 9792CBF742870B1730B9B16EA814C683A8415EFD7601DDB6D5A76D0964767028
+Server2016DatacenterCoreBYOL.vhd | 5E80E1A6721A48A10655E6154C1B90E320DF5558487D6A0D7BFC7DCD32C4D9A5
 Ubuntu1404LTS.vhd | B24CDD12352AAEBC612A4558AB9E80F031A2190E46DCB459AF736072742E20E0
-Ubuntu1604-20170619.1.vhd | 93EFB4527F413DD5A5D7FC8122210244D3EE3E9A60C9E916F43770E02AF01040
-Server2016DatacenterCoreEval0808.vhd | A159EDA262FD2BA6D3834EF31E58FA81EA464201667AEE9FC7084189D54B9A37
+Ubuntu1604-20170619.1.vhd | C481B88B60A01CBD5119A3F56632A2203EE5795678D3F3B9B764FFCA885E26CB
 
 
 ### Troubleshooting
