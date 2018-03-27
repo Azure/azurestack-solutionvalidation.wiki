@@ -1,3 +1,47 @@
+# **2018-03-28**
+_Version 3.2.0_
+
+## Validation as a Service Portal
+### Workflows
+The Validation workflow has been broken into two distinct workflows: **Solution Validation** and **Package Validation**. All previously created Validation workflows now appear as Package Validations.  
+The **Solution Validation** workflow encompasses the validation types formerly called "New OEM Solution" and "Update MAS version", meaning that the Solution Validation workflow is used for validating new Azure Stack solutions as well as validating monthly Azure Stack updates. No packages are uploaded in this workflow.  
+The **Package Validation** workflow represents the validation type formerly called "New OEM Package". The package signing process has been automated via the "sign package" button in the admin portal.
+### Common Parameters
+In all workflows, the following common test parameters have been added and will be required for scheduling tests (test parameters are also described [[here|Azure-Stack-Validation-as-a-Service-(VaaS)-Test-Parameters]]):
+* Cloud Administrator user
+* Cloud Administrator password
+* Diagnostics connection string
+
+The diagnostics connection string must be an Azure Storage Account SAS URI that meets the criteria detailed on the [[diagnostics collection document|Diagnostics-Collection-as-a-part-of-Test]]. The requirements remain the same, except that the recommended validity period is 3 months (changed from 4 days).
+### Known Issues
+If tests need to be scheduled on workflows created prior to this update, test parameters need to be reentered. This is possible only for Test Pass workflows. For previously created Validation workflows (now called Package Validations), create a new Package Validation workflow to schedule tests for validating an OEM package.
+
+## General Test Collateral Updates
+No new test collateral added. Only bug fixes to common test DLL and updated the SDK tests to use the latest version of common test DLLs.
+### VaaS pre-requisite and VHD Updates
+* Updated AzureRM version to 1.2.11
+* Updated the VHDs used for tests
+
+Below is the updated list of VHDs :
+```
+.\azcopy.exe /Source:'https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container' /Dest:'<LocalFileShare>' /Pattern:'Server2016DatacenterFullBYOL.vhd' /NC:12 /V:azcopylog.log /Y
+.\azcopy.exe /Source:'https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container' /Dest:'<LocalFileShare>' /Pattern:'Server2016DatacenterCoreBYOL.vhd' /NC:12 /V:azcopylog.log /Y
+.\azcopy.exe /Source:'https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container' /Dest:'<LocalFileShare>' /Pattern:'WindowsServer2012R2DatacenterBYOL.vhd' /NC:12 /V:azcopylog.log /Y
+.\azcopy.exe /Source:'https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container' /Dest:'<LocalFileShare>' /Pattern:'Ubuntu1404LTS.vhd' /NC:12 /V:azcopylog.log /Y
+.\azcopy.exe /Source:'https://azurestacktemplate.blob.core.windows.net/azurestacktemplate-public-container' /Dest:'<LocalFileShare>' /Pattern:'Ubuntu1604-20170619.1.vhd' /NC:12 /V:azcopylog.log /Y
+```
+
+And their associated hashes:
+
+|File Name |SHA256
+|:--------------|:--------------|
+|Server2016DatacenterFullBYOL.vhd|6ED58DCA666D530811A1EA563BA509BF9C29182B902D18FCA03C7E0868F733E9
+|WindowsServer2012R2DatacenterBYOL.vhd|9792CBF742870B1730B9B16EA814C683A8415EFD7601DDB6D5A76D0964767028
+|Server2016DatacenterCoreBYOL.vhd|5E80E1A6721A48A10655E6154C1B90E320DF5558487D6A0D7BFC7DCD32C4D9A5
+|Ubuntu1404LTS.vhd |B24CDD12352AAEBC612A4558AB9E80F031A2190E46DCB459AF736072742E20E0
+|Ubuntu1604-20170619.1.vhd |C481B88B60A01CBD5119A3F56632A2203EE5795678D3F3B9B764FFCA885E26CB
+
+
 # **2018-03-13**
 _Version 3.2.0_
 * The OEM customization package signing processs is now a standalone workflow in the Validation as a Service portal. This workflow must be used when requesting signatures on any OEM customization package.
