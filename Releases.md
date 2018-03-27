@@ -42,11 +42,6 @@ And their associated hashes:
 |Ubuntu1604-20170619.1.vhd |C481B88B60A01CBD5119A3F56632A2203EE5795678D3F3B9B764FFCA885E26CB
 
 
-# **2018-03-13**
-_Version 3.2.0_
-* The OEM customization package signing processs is now a standalone workflow in the Validation as a Service portal. This workflow must be used when requesting signatures on any OEM customization package.
-
-
 # **2018-01-30**
 _Version 3.1.0_
 
