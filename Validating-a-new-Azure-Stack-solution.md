@@ -1,5 +1,5 @@
 # Overview
-The Solution Validation workflow is required for certifying new Azure Stack solutions. The certification requires that the solution is validated for the minimum and maximum supported configuration. Other configurations between minimum and maximum will be considered certified.
+The Solution Validation workflow is used for certifying new Azure Stack solutions. The certification process requires validating the solution twice: once for your minimally supported configuration, and once for your maximally supported configuration. Other configurations between the minimum and maximum will be considered certified if workflows for both the minimum and maximum pass all certification tests.
 
 # Walkthrough
 ### Create a new workflow
