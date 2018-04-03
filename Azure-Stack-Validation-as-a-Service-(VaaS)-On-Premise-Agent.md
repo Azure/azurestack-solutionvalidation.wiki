@@ -22,7 +22,7 @@ It is not recommended to use a machine that is part of or hosted on the Azure St
 
 **Download**
 ```
-Invoke-WebRequest -Uri "https://vaastestpacksprodeastus.blob.core.windows.net/packages/Microsoft.VaaSOnPrem.TaskEngineHost.3.0.0.nupkg" -outfile "OnPremAgent.zip"
+Invoke-WebRequest -Uri "https://vaastestpacksprodeastus.blob.core.windows.net/packages/Microsoft.VaaSOnPrem.TaskEngineHost.3.2.0.nupkg" -outfile "OnPremAgent.zip"
 Expand-Archive -Path ".\OnPremAgent.zip" -DestinationPath VaaSOnPremAgent.3.2.0 -Force
 Set-Location VaaSOnPremAgent.3.2.0\lib\net46
 ```
