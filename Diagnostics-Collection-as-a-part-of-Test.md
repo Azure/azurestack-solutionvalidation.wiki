@@ -15,7 +15,7 @@ Make sure to select the **Blob storage** storage account type.
 1. Check "Service", "Container" and "Object" from **Allowed resource types**.
 1. Check "Read", "Write", "List", "Add", "Create" from **Allowed permissions**.
 1. Set **Start time** to the current time, and **End time** to 3 months from the current time.
-1. Click on "**Generate SAS**" and save the "Blob service SAS URL" string.
+1. Click on "**Generate SAS**" and save the "Blob service SAS URL" string as is (do not add container names).
 
 `Note that SAS URL expires at the End time set when the URL was generated. Ensure that the URL is sufficiently valid before sharing it with product team for debugging, or that the URL is valid for more than 30 days when scheduling tests.`
 
