@@ -6,7 +6,7 @@ _Version 3.2.0_
 The Validation workflow has been broken into two distinct workflows: **Solution Validation** and **Package Validation**. All previously created Validation workflows now appear as Package Validations.
 
 The **Solution Validation** workflow represents the validation type formerly called "New OEM Solution". This workflow is used for validating new Azure Stack solutions. No packages are uploaded in this workflow.  
-The **Package Validation** workflow encompasses the validation types formerly called "New OEM Package" and "Update MAS version". This workflow is used for validating new OEM packages as well as validating monthly Azure Stack updates. Package signing requests should be sent by email to vaashelp@microsoft.com with the *Solution name* and *Package Validation* name.
+The **Package Validation** workflow encompasses the validation types formerly called "New OEM Package" and "Update MAS version". This workflow is used for validating new OEM packages as well as validating monthly Azure Stack updates. Package signing requests should be sent by email to vaashelp@microsoft.com with the *Solution* name and *Package Validation* name.
 ### Common Parameters
 In all workflows, the following common test parameters have been added and will be required for scheduling tests (test parameters are also described [[here|Azure-Stack-Validation-as-a-Service-(VaaS)-Test-Parameters]]):
 * Cloud Administrator user
