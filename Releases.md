@@ -1,6 +1,8 @@
 # **2018-04-02**
 _Version 3.2.0_
 
+UPDATE: JSON files created using the instructions on the VaaS wiki [[here|Azure-Stack-Validation-as-a-Service-(VaaS)-Test-Parameters]] work correctly. Validation runs with the 1803 build are working correctly. 
+
 ## Validation as a Service Portal
 ### Workflows
 The Validation workflow has been broken into two distinct workflows: **Solution Validation** and **Package Validation**. All previously created Validation workflows now appear as Package Validations.
