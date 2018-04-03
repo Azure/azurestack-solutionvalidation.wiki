@@ -6,7 +6,7 @@ New OEM Package should be run when there has been a change to the firmware or dr
 2. Check system health status by running `Test-AzureStack` as described [here](https://docs.microsoft.com/en-us/azure/azure-stack/azure-stack-diagnostic-test). Fix any warnings and errors before launching any tests.
 3. Go to the VaaS portal and add a new Solution using the "New solution" button or select an existing Solution.
 4. Navigate to the "Package Validation" tile and "Start" a new workflow.  
-**Note**: It is strongly recommended that diagnostic logging be enabled for validation runs. Instructions on how to enable logging are [[here|Diagnostics-Collection-as-a-part-of-Test]].
+**Note**: Diagnostic logging must be enabled for validation runs. Instructions on how to enable logging are [[here|Diagnostics-Collection-as-a-part-of-Test]].
 5. Complete the required fields and click "Submit".  
 **Note:** An OEM Extension package must be specified for every Package Validation run. You should specify the OEM package that was installed on the solution at the time of AzureStack deployment. Instructions for generating the package blob URI are [[here|Managing-packages-for-Validation]].
 [[images/packagevalidation_1-info.png]]  
