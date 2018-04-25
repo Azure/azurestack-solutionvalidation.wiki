@@ -1,6 +1,6 @@
 When using `Package Validation` workflow to validate a package, you will need to specify a package URI to an **Azure Storage blob**. An 'Azure Storage Blob' is hosted in the Azure public cloud (and not on your AzureStack environment).
 
-`Note: Maximum size of package must be 10GB`
+**Please ensure that the zip contents are placed at the root of the zip file. There can be no sub-folders in the package.**
 
 ### Provision a storage account
 To create a storage account, follow the "**Create a storage account**" steps ONLY in this [link](https://docs.microsoft.com/en-us/azure/storage/storage-create-storage-account#create-a-storage-account).
