@@ -22,9 +22,9 @@ It is not recommended to use a machine that is part of or hosted on the Azure St
 
 **Download**
 ```
-Invoke-WebRequest -Uri "https://storage.azurestackvalidation.com/packages/Microsoft.VaaSOnPrem.TaskEngineHost.3.2.0.nupkg" -outfile "OnPremAgent.zip"
-Expand-Archive -Path ".\OnPremAgent.zip" -DestinationPath VaaSOnPremAgent.3.2.0 -Force
-Set-Location VaaSOnPremAgent.3.2.0\lib\net46
+Invoke-WebRequest -Uri "https://storage.azurestackvalidation.com/packages/Microsoft.VaaSOnPrem.TaskEngineHost.latest.nupkg" -outfile "OnPremAgent.zip"
+Expand-Archive -Path ".\OnPremAgent.zip" -DestinationPath VaaSOnPremAgent -Force
+Set-Location VaaSOnPremAgent\lib\net46
 ```
 
 **Install ALL pre-requisites**
