@@ -12,7 +12,7 @@ VaaS test passes can be launched using the LaunchVaaSTests.ps1 script. This scri
 ```
 New-Item -ItemType Directory -Path <VaaSLaunchDirectory>
 Set-Location <VaaSLaunchDirectory>
-Invoke-WebRequest -Uri https://storage.azurestackvalidation.com/packages/Microsoft.VaaS.Scripts.3.0.0.nupkg -OutFile "LaunchVaaS.zip"
+Invoke-WebRequest -Uri https://storage.azurestackvalidation.com/packages/Microsoft.VaaS.Scripts.latest.nupkg -OutFile "LaunchVaaS.zip"
 Expand-Archive -Path ".\LaunchVaaS.zip" -DestinationPath .\ -Force
 ```
 
@@ -21,15 +21,17 @@ Expand-Archive -Path ".\LaunchVaaS.zip" -DestinationPath .\ -Force
 In the following example the Functional category of tests is specified.
 ```
 $VaaSAccountCreds = New-Object System.Management.Automation.PSCredential "<VaaSUserId>", (ConvertTo-SecureString "<VaaSUserPassword>"  -AsPlainText -Force)
-$ServiceAdminCreds = New-Object System.Management.Automation.PSCredential "<ServiceAdminUser>", (ConvertTo-SecureString "<ServiceAdminPassword>" -AsPlainText -Force)
-$TenantAdminCreds = New-Object System.Management.Automation.PSCredential "<TenantAdminUser>", (ConvertTo-SecureString "<TenantAdminPassword>" -AsPlainText -Force)
 .\LaunchVaaSTests.ps1 -VaaSAccountCreds $VaaSAccountCreds `
                       -VaaSAccountTenantId <VaaSAccountTenantId> `
                       -VaaSSolutionName <VaaSSolutionName> `
                       -VaaSTestPassName <VaaSTestPassName> `
                       -VaaSTestCategories Integration,Functional `
                       -MaxScriptWaitTimeInHours 12 `
-                      -ServiceAdminCreds $ServiceAdminCreds `
-                      -TenantAdminCreds $TenantAdminCreds
+                      -ServiceAdminUserName <AzSServiceAdminUser> `
+                      -ServiceAdminUserPassword <AzSServiceAdminPassword> `
+                      -TenantAdminUserName <AzSTenantAdminUser> `
+                      -TenantAdminUserPassword <AzSTenantAdminPassword> `
+                      -CloudAdminUserName <AzSCloudAdminUser> `
+                      -CloudAdminUserPassword <AzSCloudAdminPassword>
 ```
 Learn more about the parameters [here](https://github.com/Azure/azurestack-solutionvalidation/wiki/Azure-Stack-Validation-as-a-Service-(VaaS)-Test-Parameters).
