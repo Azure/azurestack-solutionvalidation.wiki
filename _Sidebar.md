@@ -11,7 +11,7 @@
 * [[On-Premise Agent|Azure-Stack-Validation-as-a-Service-(VaaS)-On-Premise-Agent]]
 * [[Azure Stack Test Parameters|Azure-Stack-Validation-as-a-Service-(VaaS)-Test-Parameters]]
 * [[Azure Stack Diagnostics|Diagnostics-Collection-as-a-part-of-Test]]
-* [[Interactive-Feature-Verification-Testing]]
+* [[Interactive Feature Verification Testing|Interactive-Feature-Verification-Testing]]
 * **Azure Stack Test Pass workflow**
    * [[Using PowerShell Automation|Launching-VaaS-E2E-Script]]
    * [[Test Pass Report|Generating-test-pass-Report]]
