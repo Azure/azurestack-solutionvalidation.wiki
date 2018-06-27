@@ -1,3 +1,22 @@
+# **2018-06-14**
+_Version 4.0.0_
+
+## On-Premise Agent Update
+The previous version of the on-premise agent is not compatible with the 4.0.0 release of the service. All users must update the version of the agent they are using. Instructions on how to update the agent are available [here](https://github.com/Azure/azurestack-solutionvalidation/wiki/Azure-Stack-Validation-as-a-Service-(VaaS)-On-Premise-Agent)
+
+## Validation as a Service Portal
+### Package Signing Update
+When an OEM Customization package is submitted as part of the Package Validation Workflow the package format will be validated to ensure it follows the published specification. If the package does not comply the run will fail, and notification of failure will be sent via e-mail to the e-mail address of the registered Azure Active Directory contact for the tenant.
+
+### Automation Update
+Changes were made to LaunchVaaSTests PowerShell scripts that require the latest version of the scripting packages. Instructions on installing the latest version of the scripting package are available [here](https://github.com/Azure/azurestack-solutionvalidation/wiki/Launching-VaaS-E2E-Script)
+
+## Interactive Feature Verification
+The ability to provide focused feedback for certain features is now available in the Test Pass Workflow. The currently available test (“OEM Update on Azure Stack 1806 RC Validation 5.1.4.0”) checks to see if specific updates were correctly applied and then collects feedback. The documentation can be found [here](https://github.com/Azure/azurestack-solutionvalidation/wiki/Azure-Stack-Validation-as-a-Service-(VaaS)-On-Premise-Agent).
+
+## General Test Collateral Updates
+Bug fixes were made that improve stability. No new test collateral was added.
+
 # **2018-04-02**
 _Version 3.2.0_
 
