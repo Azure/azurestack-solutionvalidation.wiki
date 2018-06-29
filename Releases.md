@@ -1,3 +1,7 @@
+# **2018-06-28**
+##Interactive Test Category
+The interactive test category has been added to identify tests that enable partners to exercise non-automated (a.k.a. interactive) AzureStack scenarios.
+
 # **2018-06-14**
 _Version 4.0.0_
 
