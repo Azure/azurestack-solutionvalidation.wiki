@@ -12,16 +12,19 @@ The **Test Pass Information** page will prompt for several parameters which are 
 
 While you could enter these values manually using the method described in the below table, an alternative and the **recommended approach** is to simply upload the deployment configuration file which contains full Azure Stack stamp information. Once uploaded,  the values are automatically extracted from the file and populated in the UI.
 
-### Here is how you can locate the configuration file from the deployment that is being validated:
+### To generate the configuration file:
 * Login into DVM machine or any machine that has access to Azure Stack environment
-* Execute the below in Admin PowerShell window
+* Open a PowerShell window with Administrator privileges
+* Run the following:
 
 ```
-$params = Invoke-RestMethod -Method Get -Uri 'https://ASAppGateway:4443/ServiceTypeId/4dde37cc-6ee0-4d75-9444-7061e156507f/CloudDefinition/GetStampInformation'
+$stampInfoPass = ConvertTo-SecureString $CloudAdminPassword -AsPlainText -Force
+$stampInfoCreds = New-Object System.Management.Automation.PSCredential($CloudAdminUser, $stampInfoPass)    
+$params = Invoke-RestMethod -Method Get -Uri 'https://ASAppGateway:4443/ServiceTypeId/4dde37cc-6ee0-4d75-9444-7061e156507f/CloudDefinition/GetStampInformation' -Credential $stampInfoCreds
 ConvertTo-Json $params > stampinfoproperties.json
 ```
 
-* Upload stampinfoproperties.json on the Portal
+* Upload stampinfoproperties.json to the portal
 
 ### Below are the details on the parameters:
 
