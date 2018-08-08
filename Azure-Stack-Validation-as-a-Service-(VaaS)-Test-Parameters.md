@@ -13,7 +13,7 @@ The **Test Pass Information** page will prompt for several parameters which are 
 While you could enter these values manually using the method described in the below table, an alternative and the **recommended approach** is to simply upload the deployment configuration file which contains full Azure Stack stamp information. Once uploaded,  the values are automatically extracted from the file and populated in the UI.
 
 ### To generate the configuration file:
-* Login into DVM machine or any machine that has access to Azure Stack environment
+* Login to DVM machine or any machine that has access to Azure Stack environment
 * Open a PowerShell window with Administrator privileges
 * Run the following:
 
