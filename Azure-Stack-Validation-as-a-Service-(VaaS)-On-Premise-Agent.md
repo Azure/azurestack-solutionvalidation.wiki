@@ -35,7 +35,8 @@ Import-Module .\VaaSPreReqs.psm1 -Force
 Install-VaaSPrerequisites -AadTenantId $AadTenantId `
                           -ServiceAdminCreds $ServiceAdminCreds `
                           -ArmEndpoint https://adminmanagement.$ExternalFqdn `
-                          -Region $Region
+                          -Region $Region ` 
+                          -CloudAdminCredentials $CloudAdminCreds
 
 ```
 
