@@ -30,6 +30,7 @@ Set-Location VaaSOnPremAgent\lib\net46
 **Install ALL pre-requisites**
 ```
 $ServiceAdminCreds = New-Object System.Management.Automation.PSCredential "<aadServiceAdminUser>", (ConvertTo-SecureString "<aadServiceAdminPassword>" -AsPlainText -Force)
+$CloudAdminCreds = New-Object System.Management.Automation.PSCredential "<cloudAdminDomain\username>", (ConvertTo-SecureString "<cloudAdminPassword>" -AsPlainText -Force)
 Import-Module .\VaaSPreReqs.psm1 -Force
 Install-VaaSPrerequisites -AadTenantId $AadTenantId `
                           -ServiceAdminCreds $ServiceAdminCreds `
