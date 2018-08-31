@@ -1,3 +1,21 @@
+# **2018-08-29**
+## VaaS pre-requisite and VHD Updates
+_Version 4.0.0_
+
+* Updated the required parameters for using Install-VaaSPrerequisites. The documentation for [Azure Stack Validation as a Service (VaaS) On Premise Agent](https://github.com/Azure/azurestack-solutionvalidation/wiki/Azure-Stack-Validation-as-a-Service-(VaaS)-On-Premise-Agent) has been updated with the following:
+
+`Install-VaaSPrerequisites now requires cloud admin credentials to address an issue during package validation:`
+`$ServiceAdminCreds = New-Object System.Management.Automation.PSCredential "<aadServiceAdminUser>", (ConvertTo-SecureString "<aadServiceAdminPassword>" -AsPlainText -Force)`
+`$CloudAdminCreds = New-Object System.Management.Automation.PSCredential "<cloudAdminDomain\username>", (ConvertTo-SecureString "<cloudAdminPassword>" -AsPlainText -Force)`
+`Import-Module .\VaaSPreReqs.psm1 -Force`
+`Install-VaaSPrerequisites -AadTenantId $AadTenantId `
+                          `-ServiceAdminCreds $ServiceAdminCreds `
+                          `-ArmEndpoint https://adminmanagement.$ExternalFqdn `
+                          `-Region $Region `
+`-CloudAdminCredentials $CloudAdminCreds`
+
+**NOTE:** The $CloudAdinCreds required by the script are for the Azure Stack instance being validated not the Azure Active Directory credentials use by the VaaS tenant. 
+
 # **2018-06-28**
 ## Interactive Test Category
 The interactive test category has been added to identify tests that enable partners to exercise non-automated (a.k.a. interactive) AzureStack scenarios.
