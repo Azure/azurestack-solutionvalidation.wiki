@@ -1,6 +1,22 @@
+# **2018-10-08**
+_Version 4.0.1_
+
+## VaaS prerequisites
+
+`Install-VaaSPrerequisites` no longer requires cloud admin credentials. If you are running the latest version of this cmdlet, use the revised commands for installing prerequisites as follows:
+
+```
+$ServiceAdminCreds = New-Object System.Management.Automation.PSCredential "<aadServiceAdminUser>", (ConvertTo-SecureString "<aadServiceAdminPassword>" -AsPlainText -Force)
+Import-Module .\VaaSPreReqs.psm1 -Force
+Install-VaaSPrerequisites -AadTenantId $AadTenantId `
+                          -ServiceAdminCreds $ServiceAdminCreds `
+                          -ArmEndpoint https://adminmanagement.$ExternalFqdn `
+                          -Region $Region
+```
+
 # **2018-08-29**
-## VaaS pre-requisite and VHD Updates
 _Version 4.0.0_
+## VaaS pre-requisite and VHD Updates
 
 * Updated the required parameters for using Install-VaaSPrerequisites. The documentation for [Azure Stack Validation as a Service (VaaS) On Premise Agent](https://github.com/Azure/azurestack-solutionvalidation/wiki/Azure-Stack-Validation-as-a-Service-(VaaS)-On-Premise-Agent) has been updated with the following:
 
