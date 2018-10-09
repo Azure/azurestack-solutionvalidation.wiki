@@ -30,14 +30,11 @@ Set-Location VaaSOnPremAgent\lib\net46
 **Install ALL pre-requisites**
 ```
 $ServiceAdminCreds = New-Object System.Management.Automation.PSCredential "<aadServiceAdminUser>", (ConvertTo-SecureString "<aadServiceAdminPassword>" -AsPlainText -Force)
-$CloudAdminCreds = New-Object System.Management.Automation.PSCredential "<cloudAdminDomain\username>", (ConvertTo-SecureString "<cloudAdminPassword>" -AsPlainText -Force)
 Import-Module .\VaaSPreReqs.psm1 -Force
 Install-VaaSPrerequisites -AadTenantId $AadTenantId `
                           -ServiceAdminCreds $ServiceAdminCreds `
                           -ArmEndpoint https://adminmanagement.$ExternalFqdn `
-                          -Region $Region ` 
-                          -CloudAdminCredentials $CloudAdminCreds
-
+                          -Region $Region
 ```
 
 `Note: Pre-requisite installation performs PIR image (OS VHD) copy from Azure blob storage to your Azure Stack storage. If you are experiencing slow network transfer speed, you can alternatively download these OS VHD's once to your internal lab share (see below appendix) and specify the parameter `**`-LocalPackagePath <FileShareOrLocalPath>`**`, when executing cmdlet `**`Install-VaaSPrerequisites`**`, where FileShareOrLocalPath is the path containing the downloaded VHDs.`
