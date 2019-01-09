@@ -7,6 +7,7 @@
 2. <a href="#hardwarefaults">Hardware Faults</a>
 3. <a href="#servicesfaults">Services Faults</a>
 4. <a href="#infrafaults">Infrastructure VM Faults</a>
+5. <a href="#clusternodefaults">Cluster Node Faults</a>
 
 
 <a name="overview" />
@@ -151,21 +152,24 @@ Microsoft.VaaS.ServiceFabricFaultActions.ServiceFabricMovePrimaryReplica<br>Micr
 
 Faults|Resources
 ------|---------
-Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-ACS01
-Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-ACS02
-Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-ACS03
-Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-CA01
-Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-DC01
-Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-DC02
-Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-Gwy01
-Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-Gwy02
-Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-Sql01
-Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-Sql02
-Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-Xrp01
-Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-Xrp02
-Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-Xrp03
-Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-NC01
-Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-NC02
-Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-NC03
-Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-SLB01
-Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerOff<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstanceShutdown | InfrastructureRole:-SLB02
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerShellForceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerShellTurnOffReboot | InfrastructureRoleInstance:-ACS01
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerShellForceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerShellTurnOffReboot | InfrastructureRoleInstance:-ADFS01
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerShellForceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerShellTurnOffReboot | InfrastructureRoleInstance:-WAS01
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerShellForceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerShellTurnOffReboot | InfrastructureRoleInstance:-WASP01
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerShellForceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerShellTurnOffReboot | InfrastructureRoleInstance:-ERCS01
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerShellForceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerShellTurnOffReboot | InfrastructureRoleInstance:-DC01
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerShellForceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerShellTurnOffReboot | InfrastructureRoleInstance:-Gwy01
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerShellForceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerShellTurnOffReboot | InfrastructureRoleInstance:-Sql01
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerShellForceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerShellTurnOffReboot | InfrastructureRoleInstance:-Xrp01
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerShellForceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerShellTurnOffReboot | InfrastructureRoleInstance:-NC01
+Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerShellForceReboot<br>Microsoft.VaaS.InfraRoleFaultActions.InfraRoleInstancePowerShellTurnOffReboot | InfrastructureRoleInstance:-SLB01
+
+<a name="clusternodefaults" />
+
+#### Cluster Node Fault
+
+Faults|Resources
+------|---------
+Microsoft.VaaS.ClusterNodeFaultActions.ClusterNodeBugCheck                | ClusterNode:NodeName
+Microsoft.VaaS.ClusterNodeFaultActions.ClusterNodeDisableNetworkAdapters  | ClusterNode:NodeName
+Microsoft.VaaS.ClusterNodeFaultActions.ClusterNodePowerShellReboot        | ClusterNode:NodeName
