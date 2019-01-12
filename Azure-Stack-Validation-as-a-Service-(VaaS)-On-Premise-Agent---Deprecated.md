@@ -1,3 +1,6 @@
+**These instructions have been deprecated.** 
+Please use the information available here - https://docs.microsoft.com/en-us/azure/azure-stack/partner/azure-stack-vaas-local-agent
+
 Validation of your Azure Stack Solution can be performed using two ways:
 * Cloud Agent (**zero setup** required but this requires in-bound connectivity to your environment and Azure Stack endpoints must be resolvable from the internet)
 * On-premise Agent
