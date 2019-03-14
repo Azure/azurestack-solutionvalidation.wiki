@@ -1,3 +1,7 @@
+**THESE PAGES HAVE BEEN DEPRECATED **
+
+PLEASE REFER TO https://docs.microsoft.com/en-us/azure/azure-stack/partner/
+
 In order to report or share results for a test pass, an html report can be generated using VaaS [PowerShell cmdlets](https://www.powershellgallery.com/packages/AzureStackVaaS/) 
 
 `Note: Generating report directly from Portal is not yet supported`
