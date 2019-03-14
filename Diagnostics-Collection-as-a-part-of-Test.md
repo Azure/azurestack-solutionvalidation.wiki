@@ -1,3 +1,6 @@
+**THESE PAGES HAVE BEEN DEPRECATED **
+
+PLEASE REFER TO https://docs.microsoft.com/en-us/azure/azure-stack/partner/
 
 When a test executes and finishes, test logs are uploaded to a VaaS store. At times, to root cause an issue, we also need to analyze product logs. In order to enable this, there are tasks that you need to complete to ensure these logs are accessed in a controlled manner. These steps walk through how to provision and set access policies on an Azure storage account and where to specify the storage account in the VaaS portal.
 
