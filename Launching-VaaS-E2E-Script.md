@@ -1,3 +1,7 @@
+**THESE PAGES HAVE BEEN DEPRECATED **
+
+PLEASE REFER TO https://docs.microsoft.com/en-us/azure/azure-stack/partner/
+
 VaaS test passes can be launched using the LaunchVaaSTests.ps1 script. This script encompases the four elements of a VaaS test pass:
 
 * Installing pre-requisites
