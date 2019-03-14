@@ -1,3 +1,6 @@
+**THESE PAGES HAVE BEEN DEPRECATED **
+
+PLEASE REFER TO https://docs.microsoft.com/en-us/azure/azure-stack/partner/
 Before executing any Test Suite from VaaS, you need to select a Solution and create a Test Pass.
 
 * Log in with your registered VaaS tenant credentials
