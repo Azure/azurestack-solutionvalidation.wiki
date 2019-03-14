@@ -1,3 +1,7 @@
+**THESE PAGES HAVE BEEN DEPRECATED **
+
+PLEASE REFER TO https://docs.microsoft.com/en-us/azure/azure-stack/partner/
+
 When using `Package Validation` workflow to validate a package, you will need to specify a package URI to an **Azure Storage blob**. An 'Azure Storage Blob' is hosted in the Azure public cloud (and not on your AzureStack environment).
 
 **Note: Please ensure that the zip contents are placed at the root of the zip file. There can be no sub-folders in the package.**
