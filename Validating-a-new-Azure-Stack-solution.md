@@ -1,3 +1,7 @@
+**THESE PAGES HAVE BEEN DEPRECATED **
+
+PLEASE REFER TO https://docs.microsoft.com/en-us/azure/azure-stack/partner/
+
 # Overview
 The Solution Validation workflow is used for certifying new Azure Stack solutions. A solution represents a particular hardware BoM. This workflow should also be used when there has been a change to the hardware BoM.
 
