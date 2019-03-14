@@ -1,3 +1,7 @@
+**THESE PAGES HAVE BEEN DEPRECATED **
+
+PLEASE REFER TO https://docs.microsoft.com/en-us/azure/azure-stack/partner/
+
 ## Overview
 New OEM Package should be run when there has been a change to the firmware or drivers for an already validated solution and the goal is to get a new signed OEM Extension package from Microsoft. This run must contain the updated OEM Extension package with the drivers and firmware that have passed Windows Server logo and PCS testing. 
 
